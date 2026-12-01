@@ -1,0 +1,9 @@
+analysis,finding,interpretation
+Route activity,"2,403 routes analyzed; activity distribution is right-skewed.",A small group of routes has substantially more scheduled trips.
+Scheduled service by hour,"Busiest departure hour is 16:00, with 13,970 scheduled trips.",Scheduled service is highest in the late afternoon in this feed.
+Agency comparison,"DTC has 1,225 routes; DIMTS has 1,178 routes.",Scheduled-service differences do not establish agency performance.
+Low-frequency candidates,The 20 inspected candidates each have one trip record.,Investigate feed completeness and service patterns before labeling routes underutilized.
+Estimated route distance,Mean estimated trip distance is approximately 23.62 km.,"Distances use straight-line distances between consecutive stops, not road distances."
+Distance versus scheduled trips,Pearson correlation is approximately -0.030.,There is almost no linear relationship between these two variables in this dataset.
+Route stop coverage,Mean unique stops per route is approximately 41.06.,Routes vary in the number of distinct stops they serve.
+Potential route overlap,All 20 top candidate pairs have identical ordered stop sequences.,These require validation; identical stop patterns alone do not prove redundancy.

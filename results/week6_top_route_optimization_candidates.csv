@@ -1,0 +1,5 @@
+rank,A_route_id,A_route_long_name,B_route_id,B_route_long_name,shared_stops,A_distinct_trips,B_distinct_trips,A_XGB_prediction,B_XGB_prediction,median_nearest_gap_min,A_within_10min_pct,B_within_10min_pct,assessment,merge_decision
+1,758,817DOWN,767,817UP,53,156,151,Higher scheduled activity,Higher scheduled activity,1.0,94.23,95.36,High-priority manual operational review,Not confirmed - verify direction and operational requirements
+2,597,764UP,1596,764DOWN,63,177,171,Higher scheduled activity,Higher scheduled activity,1.0,93.79,97.66,High-priority manual operational review,Not confirmed - verify direction and operational requirements
+3,449,578DOWN,529,578UP,49,133,121,Higher scheduled activity,Higher scheduled activity,3.0,94.74,98.35,High-priority manual operational review,Not confirmed - verify direction and operational requirements
+4,612,708UP,1742,708DOWN,84,118,117,Higher scheduled activity,Higher scheduled activity,4.0,100.0,98.29,High-priority manual operational review,Not confirmed - verify direction and operational requirements

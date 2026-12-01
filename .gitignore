@@ -1,0 +1,15 @@
+# Python & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.streamlit/secrets.toml
+venv/
+env/
+*.vsix
+
+# Large Raw GTFS files exceeding GitHub 100MB limit
+# (Note: app.py and routeranker load from results/ which are all within limits)
+bus/fare_attributes.txt
+bus/fare_rules.txt
+bus/stop_times.txt

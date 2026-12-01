@@ -1,0 +1,8 @@
+check,result,status
+Missing values in route analysis,0 missing values,Passed
+Duplicate rows in route analysis,0 duplicate rows,Passed
+Constant columns,route_type,Review
+Missing route references,0,Passed
+Missing trip references,0,Passed
+Missing stop references,0,Passed
+Service IDs absent from calendar,0,Passed

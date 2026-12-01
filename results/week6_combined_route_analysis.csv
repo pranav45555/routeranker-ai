@@ -1,0 +1,2404 @@
+route_id,random_forest_prediction,xgboost_prediction,models_agree,kmeans_cluster
+1,Middle range,Middle range,True,0
+2,Middle range,Middle range,True,0
+4,Middle range,Middle range,True,0
+6,Middle range,Middle range,True,1
+8,Middle range,Higher scheduled activity,False,0
+9,Middle range,Middle range,True,0
+10,Middle range,Middle range,True,0
+11,Middle range,Middle range,True,0
+12,Middle range,Middle range,True,0
+14,Middle range,Middle range,True,0
+18,Middle range,Middle range,True,0
+19,Middle range,Middle range,True,0
+25,Middle range,Middle range,True,0
+26,Middle range,Middle range,True,0
+29,Higher scheduled activity,Higher scheduled activity,True,1
+30,Middle range,Middle range,True,1
+31,Middle range,Middle range,True,0
+32,Middle range,Middle range,True,0
+37,Middle range,Middle range,True,0
+39,Middle range,Higher scheduled activity,False,0
+41,Middle range,Middle range,True,0
+45,Middle range,Middle range,True,0
+46,Middle range,Middle range,True,1
+47,Middle range,Middle range,True,0
+48,Middle range,Middle range,True,0
+49,Middle range,Middle range,True,0
+50,Middle range,Middle range,True,0
+54,Middle range,Middle range,True,0
+55,Higher scheduled activity,Higher scheduled activity,True,1
+59,Middle range,Middle range,True,0
+65,Middle range,Middle range,True,0
+66,Higher scheduled activity,Higher scheduled activity,True,1
+67,Middle range,Middle range,True,0
+68,Middle range,Lower scheduled activity,False,0
+72,Middle range,Middle range,True,0
+78,Middle range,Middle range,True,0
+90,Middle range,Middle range,True,0
+92,Middle range,Middle range,True,0
+98,Middle range,Middle range,True,0
+105,Middle range,Middle range,True,1
+110,Middle range,Middle range,True,0
+118,Middle range,Middle range,True,0
+120,Middle range,Middle range,True,0
+121,Higher scheduled activity,Higher scheduled activity,True,1
+126,Middle range,Middle range,True,0
+127,Middle range,Middle range,True,1
+133,Middle range,Middle range,True,0
+134,Middle range,Middle range,True,0
+136,Middle range,Middle range,True,0
+138,Middle range,Middle range,True,0
+139,Middle range,Middle range,True,0
+141,Middle range,Middle range,True,0
+142,Middle range,Middle range,True,0
+148,Middle range,Middle range,True,0
+149,Middle range,Lower scheduled activity,False,0
+150,Middle range,Middle range,True,0
+151,Middle range,Middle range,True,0
+155,Middle range,Middle range,True,0
+156,Middle range,Middle range,True,0
+159,Middle range,Middle range,True,0
+160,Higher scheduled activity,Higher scheduled activity,True,1
+161,Middle range,Middle range,True,0
+164,Higher scheduled activity,Higher scheduled activity,True,1
+166,Lower scheduled activity,Lower scheduled activity,True,0
+168,Middle range,Higher scheduled activity,False,0
+169,Middle range,Middle range,True,0
+170,Middle range,Higher scheduled activity,False,0
+171,Middle range,Middle range,True,0
+172,Middle range,Middle range,True,0
+175,Middle range,Middle range,True,0
+176,Middle range,Middle range,True,0
+178,Middle range,Middle range,True,0
+183,Lower scheduled activity,Lower scheduled activity,True,0
+187,Middle range,Middle range,True,0
+189,Middle range,Middle range,True,0
+202,Middle range,Middle range,True,0
+206,Middle range,Middle range,True,0
+207,Middle range,Middle range,True,0
+209,Lower scheduled activity,Lower scheduled activity,True,0
+210,Middle range,Middle range,True,0
+211,Middle range,Middle range,True,0
+213,Middle range,Middle range,True,0
+215,Middle range,Middle range,True,0
+217,Middle range,Middle range,True,0
+219,Middle range,Middle range,True,0
+220,Middle range,Middle range,True,0
+222,Middle range,Middle range,True,0
+225,Middle range,Middle range,True,0
+229,Middle range,Middle range,True,0
+231,Middle range,Middle range,True,0
+233,Middle range,Middle range,True,0
+234,Middle range,Middle range,True,0
+235,Lower scheduled activity,Lower scheduled activity,True,0
+236,Lower scheduled activity,Lower scheduled activity,True,0
+238,Middle range,Higher scheduled activity,False,0
+240,Middle range,Middle range,True,0
+242,Middle range,Middle range,True,0
+243,Middle range,Middle range,True,0
+247,Middle range,Middle range,True,1
+248,Middle range,Middle range,True,0
+251,Middle range,Middle range,True,0
+254,Middle range,Middle range,True,0
+256,Middle range,Middle range,True,0
+258,Middle range,Middle range,True,0
+259,Middle range,Middle range,True,0
+260,Middle range,Middle range,True,0
+262,Higher scheduled activity,Higher scheduled activity,True,1
+265,Lower scheduled activity,Lower scheduled activity,True,0
+269,Middle range,Middle range,True,0
+274,Middle range,Middle range,True,0
+281,Middle range,Middle range,True,0
+284,Middle range,Middle range,True,0
+285,Higher scheduled activity,Higher scheduled activity,True,1
+286,Middle range,Middle range,True,0
+287,Higher scheduled activity,Higher scheduled activity,True,1
+290,Higher scheduled activity,Higher scheduled activity,True,1
+292,Middle range,Middle range,True,1
+294,Middle range,Middle range,True,1
+295,Middle range,Middle range,True,0
+296,Middle range,Middle range,True,0
+311,Middle range,Higher scheduled activity,False,0
+312,Higher scheduled activity,Higher scheduled activity,True,1
+315,Middle range,Higher scheduled activity,False,1
+316,Lower scheduled activity,Lower scheduled activity,True,0
+319,Higher scheduled activity,Higher scheduled activity,True,1
+320,Middle range,Middle range,True,1
+321,Middle range,Middle range,True,0
+323,Middle range,Middle range,True,0
+324,Middle range,Middle range,True,0
+326,Middle range,Middle range,True,0
+332,Middle range,Middle range,True,0
+333,Middle range,Middle range,True,0
+336,Middle range,Middle range,True,0
+338,Middle range,Middle range,True,0
+340,Middle range,Middle range,True,0
+341,Middle range,Middle range,True,0
+343,Middle range,Higher scheduled activity,False,0
+345,Middle range,Middle range,True,1
+347,Lower scheduled activity,Lower scheduled activity,True,0
+348,Lower scheduled activity,Lower scheduled activity,True,0
+350,Middle range,Middle range,True,0
+362,Middle range,Middle range,True,0
+364,Middle range,Middle range,True,0
+366,Middle range,Middle range,True,0
+367,Middle range,Middle range,True,0
+369,Middle range,Middle range,True,0
+375,Higher scheduled activity,Higher scheduled activity,True,1
+377,Middle range,Middle range,True,0
+379,Middle range,Middle range,True,0
+380,Middle range,Middle range,True,0
+381,Middle range,Middle range,True,1
+382,Middle range,Middle range,True,0
+387,Middle range,Middle range,True,0
+390,Middle range,Higher scheduled activity,False,0
+391,Middle range,Middle range,True,0
+394,Middle range,Middle range,True,0
+401,Middle range,Middle range,True,0
+405,Middle range,Middle range,True,0
+407,Middle range,Middle range,True,0
+408,Middle range,Middle range,True,1
+413,Higher scheduled activity,Higher scheduled activity,True,0
+414,Middle range,Higher scheduled activity,False,0
+416,Middle range,Middle range,True,1
+420,Middle range,Middle range,True,0
+421,Middle range,Middle range,True,0
+422,Middle range,Middle range,True,0
+423,Middle range,Middle range,True,0
+425,Middle range,Middle range,True,0
+427,Middle range,Middle range,True,0
+428,Middle range,Middle range,True,0
+431,Middle range,Middle range,True,0
+432,Lower scheduled activity,Lower scheduled activity,True,0
+435,Higher scheduled activity,Higher scheduled activity,True,1
+436,Middle range,Middle range,True,0
+437,Middle range,Middle range,True,0
+440,Middle range,Middle range,True,0
+441,Middle range,Higher scheduled activity,False,0
+443,Middle range,Middle range,True,0
+445,Middle range,Middle range,True,1
+449,Higher scheduled activity,Higher scheduled activity,True,1
+455,Middle range,Middle range,True,0
+456,Middle range,Middle range,True,1
+458,Middle range,Middle range,True,0
+460,Middle range,Middle range,True,0
+461,Middle range,Middle range,True,0
+464,Middle range,Middle range,True,0
+465,Middle range,Middle range,True,0
+469,Middle range,Middle range,True,0
+472,Middle range,Middle range,True,0
+473,Middle range,Middle range,True,0
+474,Middle range,Middle range,True,0
+476,Middle range,Middle range,True,0
+478,Middle range,Lower scheduled activity,False,0
+479,Higher scheduled activity,Higher scheduled activity,True,1
+486,Middle range,Higher scheduled activity,False,0
+487,Middle range,Middle range,True,0
+489,Lower scheduled activity,Lower scheduled activity,True,0
+490,Middle range,Middle range,True,0
+498,Middle range,Middle range,True,0
+499,Middle range,Middle range,True,0
+501,Middle range,Middle range,True,0
+503,Middle range,Middle range,True,0
+505,Lower scheduled activity,Lower scheduled activity,True,0
+506,Middle range,Middle range,True,0
+511,Higher scheduled activity,Higher scheduled activity,True,1
+512,Middle range,Middle range,True,0
+517,Middle range,Middle range,True,1
+518,Middle range,Middle range,True,0
+520,Middle range,Middle range,True,0
+522,Middle range,Middle range,True,0
+525,Higher scheduled activity,Higher scheduled activity,True,1
+526,Lower scheduled activity,Lower scheduled activity,True,0
+527,Middle range,Middle range,True,0
+528,Middle range,Middle range,True,0
+529,Higher scheduled activity,Higher scheduled activity,True,1
+534,Middle range,Higher scheduled activity,False,1
+537,Middle range,Middle range,True,0
+539,Middle range,Middle range,True,0
+547,Middle range,Middle range,True,0
+548,Middle range,Middle range,True,0
+549,Higher scheduled activity,Higher scheduled activity,True,1
+554,Middle range,Middle range,True,0
+560,Middle range,Middle range,True,0
+561,Higher scheduled activity,Higher scheduled activity,True,1
+562,Middle range,Middle range,True,0
+570,Middle range,Middle range,True,0
+571,Lower scheduled activity,Lower scheduled activity,True,0
+573,Middle range,Middle range,True,0
+574,Middle range,Middle range,True,0
+579,Middle range,Higher scheduled activity,False,1
+580,Middle range,Middle range,True,0
+581,Higher scheduled activity,Higher scheduled activity,True,1
+584,Middle range,Middle range,True,0
+585,Middle range,Higher scheduled activity,False,0
+590,Middle range,Middle range,True,0
+592,Higher scheduled activity,Higher scheduled activity,True,1
+593,Higher scheduled activity,Higher scheduled activity,True,1
+597,Higher scheduled activity,Higher scheduled activity,True,1
+598,Middle range,Middle range,True,0
+599,Lower scheduled activity,Lower scheduled activity,True,0
+603,Middle range,Middle range,True,0
+604,Middle range,Middle range,True,0
+605,Middle range,Middle range,True,0
+608,Middle range,Middle range,True,0
+611,Middle range,Middle range,True,0
+612,Higher scheduled activity,Higher scheduled activity,True,1
+613,Middle range,Middle range,True,0
+615,Middle range,Middle range,True,0
+616,Middle range,Middle range,True,0
+619,Middle range,Middle range,True,0
+623,Middle range,Middle range,True,0
+625,Lower scheduled activity,Lower scheduled activity,True,0
+626,Middle range,Middle range,True,0
+627,Middle range,Middle range,True,0
+632,Middle range,Middle range,True,1
+635,Higher scheduled activity,Higher scheduled activity,True,1
+638,Middle range,Middle range,True,0
+639,Middle range,Middle range,True,0
+645,Middle range,Middle range,True,0
+646,Middle range,Middle range,True,0
+647,Middle range,Middle range,True,0
+651,Middle range,Middle range,True,0
+652,Middle range,Middle range,True,1
+655,Middle range,Middle range,True,0
+656,Middle range,Middle range,True,0
+661,Middle range,Middle range,True,0
+665,Middle range,Middle range,True,0
+667,Middle range,Middle range,True,0
+668,Middle range,Higher scheduled activity,False,0
+669,Middle range,Middle range,True,0
+672,Middle range,Middle range,True,0
+673,Middle range,Middle range,True,0
+674,Higher scheduled activity,Higher scheduled activity,True,1
+676,Middle range,Middle range,True,0
+677,Middle range,Middle range,True,0
+681,Middle range,Middle range,True,0
+684,Middle range,Middle range,True,0
+686,Middle range,Middle range,True,0
+687,Middle range,Higher scheduled activity,False,0
+693,Middle range,Middle range,True,0
+696,Middle range,Middle range,True,0
+697,Middle range,Middle range,True,0
+702,Middle range,Middle range,True,0
+705,Middle range,Middle range,True,0
+707,Middle range,Middle range,True,0
+709,Middle range,Higher scheduled activity,False,0
+710,Higher scheduled activity,Higher scheduled activity,True,1
+711,Middle range,Middle range,True,0
+712,Middle range,Middle range,True,0
+714,Middle range,Middle range,True,0
+717,Middle range,Higher scheduled activity,False,0
+719,Middle range,Middle range,True,0
+720,Middle range,Middle range,True,0
+721,Middle range,Middle range,True,0
+727,Middle range,Middle range,True,0
+730,Lower scheduled activity,Lower scheduled activity,True,0
+731,Middle range,Higher scheduled activity,False,0
+733,Middle range,Middle range,True,0
+737,Higher scheduled activity,Higher scheduled activity,True,1
+738,Lower scheduled activity,Lower scheduled activity,True,0
+741,Middle range,Middle range,True,0
+742,Middle range,Middle range,True,0
+744,Middle range,Middle range,True,0
+745,Higher scheduled activity,Higher scheduled activity,True,1
+746,Middle range,Middle range,True,0
+750,Middle range,Middle range,True,0
+756,Middle range,Middle range,True,1
+757,Middle range,Middle range,True,0
+758,Higher scheduled activity,Higher scheduled activity,True,1
+759,Middle range,Middle range,True,0
+760,Middle range,Middle range,True,0
+761,Higher scheduled activity,Higher scheduled activity,True,1
+767,Higher scheduled activity,Higher scheduled activity,True,1
+768,Middle range,Middle range,True,0
+772,Middle range,Higher scheduled activity,False,0
+775,Middle range,Higher scheduled activity,False,0
+778,Higher scheduled activity,Higher scheduled activity,True,1
+780,Middle range,Middle range,True,0
+783,Middle range,Middle range,True,0
+784,Middle range,Middle range,True,0
+787,Middle range,Middle range,True,0
+788,Middle range,Middle range,True,0
+789,Middle range,Middle range,True,0
+793,Lower scheduled activity,Lower scheduled activity,True,0
+795,Middle range,Middle range,True,0
+796,Middle range,Middle range,True,0
+798,Middle range,Middle range,True,0
+799,Middle range,Middle range,True,0
+804,Middle range,Middle range,True,0
+806,Middle range,Middle range,True,0
+807,Middle range,Middle range,True,0
+808,Middle range,Higher scheduled activity,False,0
+809,Lower scheduled activity,Lower scheduled activity,True,0
+811,Middle range,Higher scheduled activity,False,0
+812,Middle range,Higher scheduled activity,False,0
+816,Middle range,Middle range,True,0
+817,Middle range,Middle range,True,0
+819,Middle range,Middle range,True,0
+820,Middle range,Middle range,True,0
+823,Middle range,Middle range,True,0
+831,Middle range,Middle range,True,0
+834,Middle range,Middle range,True,0
+837,Middle range,Middle range,True,0
+839,Middle range,Middle range,True,0
+840,Middle range,Middle range,True,0
+841,Middle range,Middle range,True,0
+844,Middle range,Higher scheduled activity,False,0
+845,Lower scheduled activity,Lower scheduled activity,True,0
+850,Middle range,Middle range,True,0
+855,Middle range,Middle range,True,0
+858,Lower scheduled activity,Lower scheduled activity,True,0
+861,Middle range,Middle range,True,0
+864,Middle range,Middle range,True,0
+866,Middle range,Middle range,True,0
+869,Middle range,Higher scheduled activity,False,0
+870,Middle range,Middle range,True,0
+875,Middle range,Middle range,True,1
+876,Middle range,Middle range,True,0
+877,Middle range,Middle range,True,0
+879,Middle range,Middle range,True,0
+883,Higher scheduled activity,Higher scheduled activity,True,1
+884,Middle range,Middle range,True,0
+885,Middle range,Middle range,True,0
+887,Middle range,Middle range,True,0
+889,Middle range,Middle range,True,0
+892,Lower scheduled activity,Lower scheduled activity,True,0
+893,Middle range,Lower scheduled activity,False,0
+896,Higher scheduled activity,Higher scheduled activity,True,1
+897,Middle range,Middle range,True,0
+899,Middle range,Middle range,True,0
+900,Middle range,Middle range,True,0
+903,Middle range,Middle range,True,0
+905,Middle range,Middle range,True,0
+917,Middle range,Middle range,True,0
+920,Higher scheduled activity,Higher scheduled activity,True,1
+927,Middle range,Middle range,True,0
+928,Middle range,Middle range,True,0
+932,Middle range,Middle range,True,1
+939,Middle range,Middle range,True,0
+949,Middle range,Middle range,True,0
+951,Middle range,Middle range,True,1
+954,Higher scheduled activity,Middle range,False,1
+955,Middle range,Middle range,True,0
+956,Middle range,Middle range,True,0
+959,Middle range,Middle range,True,0
+960,Middle range,Lower scheduled activity,False,0
+962,Middle range,Middle range,True,0
+971,Middle range,Middle range,True,0
+978,Middle range,Middle range,True,0
+980,Middle range,Middle range,True,0
+982,Middle range,Middle range,True,0
+985,Lower scheduled activity,Lower scheduled activity,True,0
+989,Middle range,Middle range,True,0
+990,Middle range,Middle range,True,0
+991,Middle range,Middle range,True,0
+993,Middle range,Middle range,True,0
+995,Middle range,Middle range,True,0
+996,Middle range,Middle range,True,0
+998,Middle range,Higher scheduled activity,False,0
+1000,Middle range,Middle range,True,0
+1002,Middle range,Higher scheduled activity,False,0
+1003,Higher scheduled activity,Higher scheduled activity,True,1
+1005,Middle range,Middle range,True,0
+1008,Higher scheduled activity,Higher scheduled activity,True,1
+1009,Middle range,Middle range,True,0
+1010,Middle range,Middle range,True,0
+1017,Higher scheduled activity,Higher scheduled activity,True,1
+1018,Middle range,Middle range,True,0
+1020,Middle range,Middle range,True,0
+1028,Middle range,Middle range,True,1
+1030,Middle range,Middle range,True,0
+1036,Middle range,Middle range,True,0
+1038,Middle range,Middle range,True,0
+1039,Lower scheduled activity,Lower scheduled activity,True,0
+1040,Middle range,Middle range,True,0
+1041,Middle range,Middle range,True,0
+1042,Middle range,Middle range,True,0
+1043,Middle range,Middle range,True,0
+1044,Lower scheduled activity,Lower scheduled activity,True,0
+1045,Middle range,Middle range,True,0
+1047,Middle range,Middle range,True,0
+1049,Middle range,Middle range,True,0
+1050,Higher scheduled activity,Higher scheduled activity,True,1
+1057,Lower scheduled activity,Lower scheduled activity,True,0
+1062,Middle range,Higher scheduled activity,False,0
+1063,Middle range,Middle range,True,0
+1066,Middle range,Middle range,True,0
+1067,Middle range,Middle range,True,0
+1070,Middle range,Middle range,True,0
+1072,Middle range,Middle range,True,0
+1073,Middle range,Middle range,True,0
+1076,Middle range,Middle range,True,0
+1081,Middle range,Middle range,True,0
+1084,Middle range,Middle range,True,0
+1085,Middle range,Middle range,True,0
+1086,Lower scheduled activity,Lower scheduled activity,True,0
+1088,Middle range,Middle range,True,0
+1090,Middle range,Middle range,True,0
+1092,Middle range,Middle range,True,0
+1098,Middle range,Middle range,True,0
+1099,Lower scheduled activity,Lower scheduled activity,True,0
+1106,Middle range,Middle range,True,0
+1109,Middle range,Middle range,True,0
+1110,Lower scheduled activity,Lower scheduled activity,True,0
+1115,Middle range,Middle range,True,0
+1116,Middle range,Middle range,True,0
+1117,Middle range,Middle range,True,0
+1118,Middle range,Middle range,True,0
+1121,Middle range,Middle range,True,0
+1122,Middle range,Middle range,True,0
+1128,Middle range,Middle range,True,0
+1136,Middle range,Middle range,True,0
+1137,Middle range,Middle range,True,0
+1140,Middle range,Middle range,True,0
+1142,Middle range,Middle range,True,0
+1143,Middle range,Middle range,True,0
+1144,Middle range,Middle range,True,0
+1147,Middle range,Higher scheduled activity,False,0
+1151,Middle range,Middle range,True,0
+1153,Middle range,Middle range,True,0
+1156,Middle range,Middle range,True,0
+1157,Middle range,Middle range,True,0
+1158,Middle range,Middle range,True,0
+1159,Middle range,Middle range,True,0
+1160,Middle range,Middle range,True,0
+1164,Middle range,Middle range,True,0
+1166,Middle range,Middle range,True,0
+1168,Middle range,Middle range,True,0
+1171,Middle range,Middle range,True,0
+1172,Middle range,Middle range,True,0
+1174,Middle range,Lower scheduled activity,False,0
+1176,Middle range,Middle range,True,0
+1179,Middle range,Middle range,True,0
+1180,Middle range,Middle range,True,0
+1183,Middle range,Middle range,True,0
+1185,Higher scheduled activity,Higher scheduled activity,True,1
+1188,Middle range,Middle range,True,0
+1200,Higher scheduled activity,Higher scheduled activity,True,1
+1203,Lower scheduled activity,Lower scheduled activity,True,0
+1206,Middle range,Middle range,True,0
+1209,Middle range,Middle range,True,0
+1211,Middle range,Middle range,True,0
+1214,Middle range,Middle range,True,1
+1216,Middle range,Higher scheduled activity,False,0
+1219,Middle range,Middle range,True,0
+1223,Middle range,Middle range,True,0
+1225,Middle range,Higher scheduled activity,False,0
+1226,Middle range,Middle range,True,0
+1228,Lower scheduled activity,Lower scheduled activity,True,0
+1231,Middle range,Higher scheduled activity,False,0
+1232,Middle range,Higher scheduled activity,False,0
+1234,Middle range,Middle range,True,0
+1238,Middle range,Middle range,True,0
+1239,Middle range,Higher scheduled activity,False,1
+1241,Middle range,Middle range,True,0
+1244,Middle range,Middle range,True,0
+1245,Middle range,Middle range,True,0
+1247,Middle range,Middle range,True,0
+1249,Middle range,Middle range,True,0
+1250,Higher scheduled activity,Higher scheduled activity,True,0
+1251,Middle range,Middle range,True,0
+1252,Middle range,Middle range,True,0
+1256,Middle range,Higher scheduled activity,False,0
+1257,Middle range,Middle range,True,0
+1261,Middle range,Middle range,True,0
+1262,Middle range,Middle range,True,0
+1263,Middle range,Middle range,True,0
+1264,Middle range,Middle range,True,0
+1265,Middle range,Middle range,True,0
+1269,Middle range,Middle range,True,0
+1272,Middle range,Middle range,True,0
+1280,Middle range,Middle range,True,0
+1281,Middle range,Middle range,True,0
+1285,Middle range,Higher scheduled activity,False,1
+1288,Middle range,Middle range,True,0
+1297,Middle range,Middle range,True,0
+1300,Middle range,Higher scheduled activity,False,0
+1303,Middle range,Higher scheduled activity,False,0
+1304,Middle range,Middle range,True,0
+1307,Middle range,Middle range,True,0
+1308,Middle range,Middle range,True,0
+1310,Higher scheduled activity,Higher scheduled activity,True,1
+1313,Lower scheduled activity,Lower scheduled activity,True,0
+1314,Middle range,Lower scheduled activity,False,0
+1315,Middle range,Middle range,True,0
+1318,Middle range,Middle range,True,0
+1319,Middle range,Middle range,True,0
+1321,Middle range,Higher scheduled activity,False,0
+1326,Lower scheduled activity,Lower scheduled activity,True,0
+1327,Middle range,Middle range,True,0
+1329,Middle range,Higher scheduled activity,False,0
+1336,Middle range,Middle range,True,0
+1340,Middle range,Middle range,True,0
+1341,Middle range,Middle range,True,0
+1344,Middle range,Higher scheduled activity,False,0
+1346,Middle range,Middle range,True,0
+1347,Middle range,Middle range,True,0
+1349,Middle range,Middle range,True,0
+1356,Middle range,Middle range,True,0
+1357,Middle range,Middle range,True,0
+1365,Middle range,Higher scheduled activity,False,0
+1367,Middle range,Middle range,True,0
+1370,Lower scheduled activity,Lower scheduled activity,True,0
+1371,Middle range,Middle range,True,1
+1373,Middle range,Middle range,True,0
+1375,Middle range,Higher scheduled activity,False,1
+1379,Middle range,Middle range,True,0
+1386,Middle range,Middle range,True,0
+1391,Middle range,Higher scheduled activity,False,1
+1401,Middle range,Middle range,True,1
+1403,Middle range,Middle range,True,0
+1406,Middle range,Middle range,True,0
+1407,Middle range,Middle range,True,0
+1409,Middle range,Middle range,True,0
+1411,Middle range,Middle range,True,0
+1412,Higher scheduled activity,Higher scheduled activity,True,1
+1416,Lower scheduled activity,Lower scheduled activity,True,0
+1418,Middle range,Middle range,True,0
+1419,Middle range,Middle range,True,0
+1420,Middle range,Middle range,True,1
+1424,Middle range,Middle range,True,0
+1425,Middle range,Higher scheduled activity,False,0
+1427,Middle range,Middle range,True,0
+1429,Middle range,Middle range,True,0
+1433,Middle range,Middle range,True,0
+1434,Middle range,Higher scheduled activity,False,1
+1435,Middle range,Middle range,True,0
+1444,Middle range,Middle range,True,0
+1448,Middle range,Middle range,True,0
+1452,Middle range,Middle range,True,0
+1457,Middle range,Middle range,True,0
+1459,Middle range,Middle range,True,0
+1460,Middle range,Middle range,True,0
+1461,Middle range,Middle range,True,0
+1463,Middle range,Middle range,True,0
+1466,Middle range,Middle range,True,0
+1469,Middle range,Middle range,True,0
+1470,Middle range,Middle range,True,0
+1472,Middle range,Middle range,True,0
+1473,Middle range,Middle range,True,0
+1475,Middle range,Middle range,True,0
+1478,Middle range,Middle range,True,0
+1482,Middle range,Middle range,True,0
+1484,Middle range,Higher scheduled activity,False,0
+1486,Middle range,Middle range,True,0
+1487,Middle range,Higher scheduled activity,False,1
+1488,Middle range,Middle range,True,1
+1489,Middle range,Middle range,True,0
+1490,Middle range,Middle range,True,0
+1492,Lower scheduled activity,Lower scheduled activity,True,0
+1497,Middle range,Middle range,True,0
+1501,Middle range,Lower scheduled activity,False,0
+1506,Middle range,Middle range,True,0
+1511,Middle range,Higher scheduled activity,False,0
+1512,Middle range,Higher scheduled activity,False,0
+1516,Middle range,Middle range,True,0
+1518,Middle range,Middle range,True,0
+1521,Middle range,Middle range,True,0
+1523,Lower scheduled activity,Lower scheduled activity,True,0
+1525,Middle range,Middle range,True,0
+1532,Middle range,Higher scheduled activity,False,0
+1534,Middle range,Middle range,True,0
+1541,Middle range,Middle range,True,0
+1547,Middle range,Middle range,True,0
+1550,Middle range,Middle range,True,1
+1551,Middle range,Middle range,True,0
+1554,Middle range,Middle range,True,0
+1555,Middle range,Middle range,True,0
+1563,Lower scheduled activity,Lower scheduled activity,True,0
+1564,Middle range,Middle range,True,0
+1569,Middle range,Middle range,True,0
+1571,Middle range,Middle range,True,0
+1572,Middle range,Lower scheduled activity,False,0
+1575,Middle range,Middle range,True,0
+1580,Middle range,Middle range,True,0
+1584,Middle range,Middle range,True,0
+1590,Middle range,Middle range,True,0
+1591,Middle range,Higher scheduled activity,False,0
+1594,Middle range,Higher scheduled activity,False,0
+1596,Higher scheduled activity,Higher scheduled activity,True,1
+1600,Middle range,Middle range,True,0
+1602,Middle range,Middle range,True,0
+1603,Middle range,Middle range,True,0
+1604,Middle range,Middle range,True,0
+1607,Middle range,Middle range,True,0
+1616,Middle range,Middle range,True,0
+1621,Middle range,Higher scheduled activity,False,0
+1622,Middle range,Middle range,True,0
+1627,Middle range,Middle range,True,0
+1630,Middle range,Middle range,True,0
+1635,Middle range,Middle range,True,0
+1639,Middle range,Middle range,True,0
+1644,Middle range,Middle range,True,0
+1646,Middle range,Middle range,True,0
+1651,Middle range,Higher scheduled activity,False,0
+1652,Middle range,Lower scheduled activity,False,0
+1654,Middle range,Middle range,True,0
+1655,Middle range,Middle range,True,0
+1657,Middle range,Middle range,True,0
+1658,Middle range,Middle range,True,0
+1663,Middle range,Middle range,True,0
+1665,Middle range,Middle range,True,0
+1667,Lower scheduled activity,Lower scheduled activity,True,0
+1670,Middle range,Middle range,True,1
+1672,Middle range,Higher scheduled activity,False,0
+1674,Middle range,Middle range,True,0
+1675,Middle range,Higher scheduled activity,False,0
+1678,Middle range,Middle range,True,0
+1687,Middle range,Middle range,True,0
+1689,Middle range,Middle range,True,0
+1691,Higher scheduled activity,Higher scheduled activity,True,1
+1693,Middle range,Middle range,True,0
+1697,Lower scheduled activity,Lower scheduled activity,True,0
+1699,Middle range,Middle range,True,0
+1700,Higher scheduled activity,Higher scheduled activity,True,1
+1706,Middle range,Middle range,True,0
+1707,Middle range,Middle range,True,0
+1710,Middle range,Middle range,True,0
+1713,Middle range,Middle range,True,0
+1714,Middle range,Middle range,True,0
+1718,Middle range,Middle range,True,0
+1720,Middle range,Middle range,True,0
+1722,Middle range,Middle range,True,0
+1725,Middle range,Middle range,True,1
+1731,Middle range,Middle range,True,0
+1735,Middle range,Middle range,True,0
+1739,Lower scheduled activity,Lower scheduled activity,True,0
+1741,Middle range,Middle range,True,0
+1742,Higher scheduled activity,Higher scheduled activity,True,1
+1743,Higher scheduled activity,Higher scheduled activity,True,0
+1744,Middle range,Higher scheduled activity,False,0
+1747,Middle range,Middle range,True,0
+1750,Middle range,Middle range,True,0
+1752,Middle range,Middle range,True,0
+1754,Middle range,Middle range,True,0
+1756,Middle range,Middle range,True,0
+1758,Middle range,Middle range,True,0
+1760,Middle range,Middle range,True,0
+1770,Middle range,Middle range,True,0
+1774,Middle range,Middle range,True,0
+1776,Middle range,Middle range,True,0
+1785,Middle range,Middle range,True,0
+1786,Middle range,Higher scheduled activity,False,0
+1789,Middle range,Higher scheduled activity,False,0
+1790,Middle range,Middle range,True,0
+1791,Middle range,Middle range,True,0
+1795,Middle range,Middle range,True,0
+1796,Middle range,Middle range,True,0
+1798,Middle range,Middle range,True,0
+1801,Middle range,Middle range,True,0
+1804,Middle range,Higher scheduled activity,False,0
+1807,Middle range,Middle range,True,0
+1815,Middle range,Middle range,True,0
+1818,Middle range,Middle range,True,0
+1824,Higher scheduled activity,Higher scheduled activity,True,1
+1825,Middle range,Middle range,True,0
+1832,Middle range,Middle range,True,0
+1834,Middle range,Middle range,True,0
+1836,Middle range,Middle range,True,0
+1837,Middle range,Middle range,True,0
+1839,Middle range,Middle range,True,0
+1840,Higher scheduled activity,Higher scheduled activity,True,1
+1841,Middle range,Lower scheduled activity,False,0
+1844,Middle range,Middle range,True,0
+1846,Middle range,Middle range,True,0
+1847,Middle range,Middle range,True,0
+1850,Middle range,Middle range,True,0
+1851,Middle range,Middle range,True,0
+1852,Middle range,Lower scheduled activity,False,0
+1853,Middle range,Higher scheduled activity,False,0
+1854,Middle range,Middle range,True,0
+1859,Middle range,Higher scheduled activity,False,0
+1865,Middle range,Middle range,True,0
+1872,Middle range,Middle range,True,0
+1877,Lower scheduled activity,Lower scheduled activity,True,0
+1888,Middle range,Middle range,True,0
+1891,Higher scheduled activity,Higher scheduled activity,True,1
+1892,Middle range,Higher scheduled activity,False,0
+1893,Higher scheduled activity,Higher scheduled activity,True,1
+1895,Middle range,Middle range,True,0
+1897,Middle range,Middle range,True,0
+1901,Middle range,Middle range,True,0
+1907,Middle range,Middle range,True,0
+1908,Middle range,Middle range,True,0
+1913,Higher scheduled activity,Higher scheduled activity,True,1
+1914,Middle range,Middle range,True,0
+1917,Middle range,Middle range,True,0
+1922,Middle range,Middle range,True,0
+1926,Middle range,Middle range,True,0
+1929,Middle range,Middle range,True,0
+1931,Middle range,Middle range,True,0
+1933,Middle range,Middle range,True,0
+1934,Middle range,Middle range,True,0
+1940,Middle range,Middle range,True,0
+1941,Middle range,Middle range,True,0
+1944,Lower scheduled activity,Lower scheduled activity,True,0
+1946,Lower scheduled activity,Lower scheduled activity,True,0
+1948,Middle range,Middle range,True,0
+1949,Middle range,Middle range,True,0
+1952,Higher scheduled activity,Higher scheduled activity,True,1
+1957,Middle range,Middle range,True,0
+1961,Middle range,Middle range,True,0
+1964,Middle range,Middle range,True,0
+1965,Higher scheduled activity,Higher scheduled activity,True,0
+1966,Middle range,Higher scheduled activity,False,0
+1970,Lower scheduled activity,Lower scheduled activity,True,0
+1972,Middle range,Middle range,True,0
+1973,Middle range,Middle range,True,0
+1979,Middle range,Middle range,True,0
+1983,Middle range,Middle range,True,0
+1985,Middle range,Middle range,True,0
+1993,Middle range,Middle range,True,0
+1996,Middle range,Middle range,True,0
+1999,Middle range,Middle range,True,0
+2001,Lower scheduled activity,Lower scheduled activity,True,0
+2004,Middle range,Middle range,True,0
+2005,Middle range,Middle range,True,0
+2006,Higher scheduled activity,Higher scheduled activity,True,0
+2007,Middle range,Middle range,True,0
+2012,Middle range,Middle range,True,0
+2015,Middle range,Middle range,True,0
+2016,Middle range,Middle range,True,0
+2018,Middle range,Higher scheduled activity,False,0
+2021,Middle range,Middle range,True,0
+2026,Middle range,Middle range,True,0
+2031,Middle range,Middle range,True,0
+2033,Middle range,Middle range,True,0
+2036,Middle range,Middle range,True,0
+2039,Middle range,Middle range,True,0
+2044,Middle range,Middle range,True,0
+2045,Middle range,Middle range,True,0
+2046,Middle range,Middle range,True,0
+2050,Middle range,Middle range,True,0
+2051,Middle range,Middle range,True,0
+2052,Middle range,Middle range,True,0
+2054,Middle range,Middle range,True,0
+2057,Middle range,Middle range,True,0
+2059,Middle range,Middle range,True,0
+2061,Middle range,Middle range,True,0
+2066,Lower scheduled activity,Lower scheduled activity,True,0
+2068,Middle range,Higher scheduled activity,False,0
+2069,Middle range,Middle range,True,0
+2070,Middle range,Middle range,True,0
+2072,Middle range,Middle range,True,0
+2074,Middle range,Middle range,True,0
+2080,Middle range,Middle range,True,0
+2082,Middle range,Middle range,True,0
+2083,Middle range,Middle range,True,0
+2087,Middle range,Middle range,True,0
+2091,Middle range,Middle range,True,0
+2093,Middle range,Middle range,True,0
+2095,Middle range,Middle range,True,0
+2097,Middle range,Middle range,True,0
+2098,Middle range,Middle range,True,0
+2101,Lower scheduled activity,Lower scheduled activity,True,0
+2102,Middle range,Middle range,True,0
+2103,Middle range,Middle range,True,0
+2108,Middle range,Middle range,True,0
+2110,Middle range,Middle range,True,0
+2112,Middle range,Middle range,True,0
+2114,Middle range,Middle range,True,0
+2117,Middle range,Middle range,True,0
+2121,Middle range,Middle range,True,0
+2122,Middle range,Lower scheduled activity,False,0
+2125,Middle range,Middle range,True,0
+2127,Middle range,Middle range,True,1
+2132,Middle range,Middle range,True,0
+2136,Middle range,Middle range,True,0
+2139,Middle range,Middle range,True,0
+2140,Higher scheduled activity,Higher scheduled activity,True,1
+2142,Middle range,Middle range,True,0
+2143,Middle range,Middle range,True,0
+2147,Middle range,Middle range,True,0
+2149,Middle range,Middle range,True,0
+2150,Lower scheduled activity,Lower scheduled activity,True,0
+2151,Middle range,Middle range,True,0
+5000,Higher scheduled activity,Higher scheduled activity,True,1
+5001,Middle range,Middle range,True,0
+5002,Middle range,Middle range,True,0
+5003,Middle range,Middle range,True,0
+5004,Middle range,Middle range,True,0
+5005,Middle range,Middle range,True,0
+5006,Lower scheduled activity,Lower scheduled activity,True,0
+5007,Higher scheduled activity,Higher scheduled activity,True,1
+5008,Lower scheduled activity,Lower scheduled activity,True,0
+5009,Lower scheduled activity,Lower scheduled activity,True,0
+5010,Higher scheduled activity,Higher scheduled activity,True,1
+5011,Middle range,Middle range,True,0
+5012,Middle range,Higher scheduled activity,False,0
+5013,Middle range,Lower scheduled activity,False,0
+5014,Middle range,Middle range,True,0
+5015,Higher scheduled activity,Higher scheduled activity,True,1
+5016,Middle range,Higher scheduled activity,False,1
+5017,Higher scheduled activity,Higher scheduled activity,True,1
+5018,Middle range,Higher scheduled activity,False,0
+5019,Middle range,Middle range,True,0
+5020,Middle range,Middle range,True,0
+5021,Middle range,Middle range,True,0
+5022,Lower scheduled activity,Lower scheduled activity,True,0
+5023,Middle range,Middle range,True,0
+5024,Middle range,Middle range,True,0
+5025,Middle range,Middle range,True,0
+5026,Middle range,Lower scheduled activity,False,0
+5027,Higher scheduled activity,Higher scheduled activity,True,1
+5028,Middle range,Higher scheduled activity,False,1
+5029,Higher scheduled activity,Higher scheduled activity,True,1
+5030,Middle range,Middle range,True,0
+5031,Middle range,Middle range,True,0
+5032,Middle range,Middle range,True,0
+5033,Middle range,Middle range,True,0
+5034,Middle range,Middle range,True,0
+5035,Middle range,Middle range,True,0
+5036,Middle range,Middle range,True,0
+5037,Middle range,Middle range,True,0
+5038,Lower scheduled activity,Lower scheduled activity,True,0
+5039,Lower scheduled activity,Lower scheduled activity,True,0
+5040,Middle range,Middle range,True,0
+5041,Lower scheduled activity,Lower scheduled activity,True,0
+5042,Higher scheduled activity,Higher scheduled activity,True,1
+5043,Middle range,Higher scheduled activity,False,0
+5044,Middle range,Higher scheduled activity,False,0
+5045,Lower scheduled activity,Lower scheduled activity,True,0
+5046,Middle range,Middle range,True,0
+5047,Higher scheduled activity,Higher scheduled activity,True,0
+5048,Middle range,Middle range,True,0
+5049,Middle range,Middle range,True,0
+5050,Middle range,Middle range,True,0
+5051,Middle range,Higher scheduled activity,False,1
+5052,Lower scheduled activity,Lower scheduled activity,True,0
+5053,Middle range,Middle range,True,0
+5054,Middle range,Middle range,True,0
+5055,Middle range,Middle range,True,0
+5056,Middle range,Middle range,True,0
+5057,Lower scheduled activity,Lower scheduled activity,True,0
+5058,Middle range,Higher scheduled activity,False,1
+5059,Middle range,Middle range,True,0
+5060,Lower scheduled activity,Lower scheduled activity,True,0
+5061,Middle range,Middle range,True,0
+5062,Middle range,Middle range,True,0
+5063,Lower scheduled activity,Lower scheduled activity,True,0
+5064,Higher scheduled activity,Higher scheduled activity,True,1
+5065,Lower scheduled activity,Lower scheduled activity,True,0
+5066,Lower scheduled activity,Lower scheduled activity,True,0
+5067,Lower scheduled activity,Lower scheduled activity,True,0
+5068,Higher scheduled activity,Higher scheduled activity,True,1
+5069,Middle range,Middle range,True,0
+5070,Middle range,Higher scheduled activity,False,1
+5071,Middle range,Middle range,True,1
+5072,Middle range,Higher scheduled activity,False,1
+5073,Middle range,Higher scheduled activity,False,1
+5074,Lower scheduled activity,Lower scheduled activity,True,0
+5075,Lower scheduled activity,Lower scheduled activity,True,0
+5076,Middle range,Middle range,True,0
+5077,Middle range,Middle range,True,0
+5078,Lower scheduled activity,Lower scheduled activity,True,0
+5079,Lower scheduled activity,Lower scheduled activity,True,0
+5080,Middle range,Higher scheduled activity,False,1
+5081,Middle range,Middle range,True,0
+5082,Middle range,Middle range,True,0
+5083,Lower scheduled activity,Lower scheduled activity,True,0
+5084,Middle range,Middle range,True,0
+5085,Middle range,Middle range,True,0
+5086,Lower scheduled activity,Lower scheduled activity,True,0
+5087,Higher scheduled activity,Higher scheduled activity,True,1
+5088,Middle range,Middle range,True,0
+5089,Lower scheduled activity,Lower scheduled activity,True,0
+5090,Middle range,Higher scheduled activity,False,0
+5091,Middle range,Middle range,True,0
+5092,Lower scheduled activity,Lower scheduled activity,True,0
+5093,Higher scheduled activity,Higher scheduled activity,True,1
+5094,Higher scheduled activity,Higher scheduled activity,True,1
+5095,Middle range,Middle range,True,0
+5096,Middle range,Higher scheduled activity,False,0
+5097,Middle range,Higher scheduled activity,False,0
+5098,Middle range,Middle range,True,0
+5099,Higher scheduled activity,Higher scheduled activity,True,1
+5100,Middle range,Middle range,True,0
+5101,Middle range,Middle range,True,0
+5102,Lower scheduled activity,Lower scheduled activity,True,0
+5103,Middle range,Middle range,True,0
+5104,Lower scheduled activity,Lower scheduled activity,True,0
+5105,Middle range,Middle range,True,0
+5106,Middle range,Middle range,True,0
+5107,Higher scheduled activity,Higher scheduled activity,True,1
+5108,Higher scheduled activity,Higher scheduled activity,True,1
+5109,Higher scheduled activity,Higher scheduled activity,True,1
+5110,Middle range,Middle range,True,0
+5111,Middle range,Middle range,True,0
+5112,Middle range,Middle range,True,0
+5113,Middle range,Lower scheduled activity,False,0
+5114,Lower scheduled activity,Lower scheduled activity,True,0
+5115,Lower scheduled activity,Lower scheduled activity,True,0
+5116,Lower scheduled activity,Lower scheduled activity,True,0
+5117,Middle range,Middle range,True,0
+5118,Middle range,Middle range,True,0
+5119,Middle range,Higher scheduled activity,False,0
+5120,Middle range,Higher scheduled activity,False,0
+5121,Middle range,Higher scheduled activity,False,0
+5122,Middle range,Higher scheduled activity,False,0
+5123,Middle range,Higher scheduled activity,False,0
+5124,Middle range,Middle range,True,0
+5125,Middle range,Middle range,True,0
+5126,Middle range,Higher scheduled activity,False,0
+5127,Middle range,Higher scheduled activity,False,0
+5128,Middle range,Middle range,True,0
+5129,Higher scheduled activity,Higher scheduled activity,True,1
+5130,Middle range,Higher scheduled activity,False,1
+5131,Middle range,Higher scheduled activity,False,1
+5132,Lower scheduled activity,Lower scheduled activity,True,0
+5133,Middle range,Higher scheduled activity,False,0
+5134,Middle range,Middle range,True,0
+5135,Middle range,Middle range,True,0
+5136,Middle range,Middle range,True,0
+5137,Middle range,Middle range,True,0
+5138,Middle range,Middle range,True,0
+5139,Middle range,Middle range,True,0
+5140,Middle range,Middle range,True,0
+5141,Lower scheduled activity,Lower scheduled activity,True,0
+5142,Middle range,Higher scheduled activity,False,0
+5143,Middle range,Higher scheduled activity,False,0
+5144,Middle range,Middle range,True,0
+5145,Middle range,Middle range,True,0
+5146,Middle range,Middle range,True,0
+5147,Middle range,Middle range,True,0
+5148,Lower scheduled activity,Lower scheduled activity,True,0
+5149,Middle range,Middle range,True,0
+5150,Middle range,Middle range,True,0
+5151,Middle range,Middle range,True,0
+5152,Lower scheduled activity,Lower scheduled activity,True,0
+5153,Middle range,Middle range,True,0
+5154,Higher scheduled activity,Higher scheduled activity,True,1
+5155,Middle range,Middle range,True,0
+5156,Middle range,Middle range,True,0
+5157,Middle range,Middle range,True,0
+5158,Middle range,Middle range,True,0
+5159,Middle range,Middle range,True,0
+5160,Higher scheduled activity,Higher scheduled activity,True,0
+5161,Lower scheduled activity,Lower scheduled activity,True,0
+5162,Middle range,Middle range,True,0
+5163,Middle range,Middle range,True,0
+5164,Middle range,Middle range,True,0
+5165,Middle range,Middle range,True,0
+5166,Higher scheduled activity,Higher scheduled activity,True,1
+5167,Lower scheduled activity,Lower scheduled activity,True,0
+5168,Lower scheduled activity,Lower scheduled activity,True,0
+5169,Higher scheduled activity,Higher scheduled activity,True,1
+5170,Middle range,Middle range,True,1
+5171,Higher scheduled activity,Higher scheduled activity,True,1
+5172,Middle range,Middle range,True,0
+5173,Middle range,Middle range,True,0
+5174,Middle range,Higher scheduled activity,False,0
+5175,Middle range,Middle range,True,0
+5176,Higher scheduled activity,Higher scheduled activity,True,0
+5177,Middle range,Middle range,True,0
+5178,Middle range,Middle range,True,0
+5179,Middle range,Middle range,True,0
+5180,Middle range,Middle range,True,0
+5181,Higher scheduled activity,Higher scheduled activity,True,1
+5182,Lower scheduled activity,Lower scheduled activity,True,0
+5183,Lower scheduled activity,Lower scheduled activity,True,0
+5184,Middle range,Middle range,True,0
+5185,Middle range,Middle range,True,1
+5186,Middle range,Middle range,True,0
+5187,Middle range,Middle range,True,0
+5188,Higher scheduled activity,Higher scheduled activity,True,1
+5189,Higher scheduled activity,Higher scheduled activity,True,1
+5190,Lower scheduled activity,Lower scheduled activity,True,0
+5191,Higher scheduled activity,Higher scheduled activity,True,1
+5192,Higher scheduled activity,Higher scheduled activity,True,1
+5193,Middle range,Middle range,True,0
+5194,Middle range,Middle range,True,0
+5195,Middle range,Middle range,True,0
+5196,Middle range,Middle range,True,0
+5197,Higher scheduled activity,Higher scheduled activity,True,1
+5198,Lower scheduled activity,Lower scheduled activity,True,0
+5199,Middle range,Middle range,True,0
+5200,Middle range,Middle range,True,0
+5201,Middle range,Middle range,True,0
+5202,Lower scheduled activity,Lower scheduled activity,True,0
+5203,Lower scheduled activity,Lower scheduled activity,True,0
+5204,Middle range,Higher scheduled activity,False,0
+5205,Middle range,Higher scheduled activity,False,0
+5206,Middle range,Middle range,True,0
+5207,Middle range,Middle range,True,0
+5208,Middle range,Middle range,True,0
+5209,Middle range,Middle range,True,0
+5210,Middle range,Middle range,True,0
+5211,Higher scheduled activity,Higher scheduled activity,True,1
+5212,Higher scheduled activity,Higher scheduled activity,True,1
+5213,Middle range,Middle range,True,0
+5214,Middle range,Middle range,True,0
+5215,Middle range,Middle range,True,0
+5216,Middle range,Higher scheduled activity,False,0
+5217,Middle range,Lower scheduled activity,False,0
+5218,Middle range,Lower scheduled activity,False,0
+5219,Middle range,Higher scheduled activity,False,1
+5220,Middle range,Middle range,True,1
+5221,Middle range,Middle range,True,0
+5222,Middle range,Middle range,True,0
+5223,Middle range,Higher scheduled activity,False,1
+5224,Middle range,Higher scheduled activity,False,1
+5225,Middle range,Middle range,True,0
+5226,Middle range,Middle range,True,0
+5227,Middle range,Middle range,True,0
+5228,Middle range,Higher scheduled activity,False,0
+5229,Middle range,Middle range,True,1
+5230,Higher scheduled activity,Higher scheduled activity,True,1
+5231,Lower scheduled activity,Lower scheduled activity,True,0
+5232,Middle range,Middle range,True,0
+5233,Lower scheduled activity,Lower scheduled activity,True,0
+5234,Higher scheduled activity,Higher scheduled activity,True,1
+5235,Middle range,Middle range,True,0
+5236,Middle range,Middle range,True,0
+5237,Middle range,Middle range,True,0
+5238,Middle range,Middle range,True,0
+5239,Middle range,Lower scheduled activity,False,0
+5240,Middle range,Middle range,True,0
+5241,Middle range,Middle range,True,0
+5242,Middle range,Middle range,True,0
+5243,Middle range,Higher scheduled activity,False,1
+5244,Lower scheduled activity,Lower scheduled activity,True,0
+5245,Middle range,Middle range,True,1
+5246,Higher scheduled activity,Higher scheduled activity,True,1
+5247,Higher scheduled activity,Higher scheduled activity,True,1
+5248,Higher scheduled activity,Higher scheduled activity,True,1
+5249,Middle range,Middle range,True,0
+5250,Lower scheduled activity,Lower scheduled activity,True,0
+5251,Middle range,Higher scheduled activity,False,0
+5252,Middle range,Higher scheduled activity,False,0
+5253,Middle range,Higher scheduled activity,False,0
+5254,Higher scheduled activity,Higher scheduled activity,True,1
+5255,Lower scheduled activity,Lower scheduled activity,True,0
+5256,Lower scheduled activity,Lower scheduled activity,True,0
+5257,Lower scheduled activity,Lower scheduled activity,True,0
+5258,Lower scheduled activity,Lower scheduled activity,True,0
+5259,Middle range,Lower scheduled activity,False,0
+5260,Lower scheduled activity,Lower scheduled activity,True,0
+5261,Middle range,Middle range,True,0
+5262,Middle range,Middle range,True,0
+5263,Middle range,Higher scheduled activity,False,0
+5264,Middle range,Higher scheduled activity,False,0
+5265,Middle range,Middle range,True,0
+5266,Middle range,Middle range,True,0
+5267,Middle range,Middle range,True,0
+5268,Middle range,Lower scheduled activity,False,0
+5269,Middle range,Higher scheduled activity,False,1
+5270,Lower scheduled activity,Lower scheduled activity,True,0
+5271,Middle range,Higher scheduled activity,False,0
+5272,Middle range,Middle range,True,1
+5273,Middle range,Middle range,True,0
+5274,Middle range,Middle range,True,1
+5275,Higher scheduled activity,Higher scheduled activity,True,1
+5276,Lower scheduled activity,Lower scheduled activity,True,0
+5277,Lower scheduled activity,Lower scheduled activity,True,0
+5278,Lower scheduled activity,Lower scheduled activity,True,0
+5279,Middle range,Middle range,True,0
+5280,Lower scheduled activity,Lower scheduled activity,True,0
+5281,Lower scheduled activity,Lower scheduled activity,True,0
+5282,Middle range,Lower scheduled activity,False,0
+5283,Middle range,Middle range,True,0
+5284,Lower scheduled activity,Lower scheduled activity,True,0
+5285,Higher scheduled activity,Higher scheduled activity,True,1
+5286,Higher scheduled activity,Higher scheduled activity,True,1
+5287,Higher scheduled activity,Higher scheduled activity,True,1
+5288,Lower scheduled activity,Lower scheduled activity,True,0
+5289,Lower scheduled activity,Lower scheduled activity,True,0
+5290,Middle range,Middle range,True,0
+5291,Middle range,Middle range,True,1
+5292,Higher scheduled activity,Higher scheduled activity,True,1
+5293,Lower scheduled activity,Lower scheduled activity,True,0
+5294,Middle range,Middle range,True,0
+5295,Middle range,Middle range,True,0
+5296,Lower scheduled activity,Lower scheduled activity,True,0
+5297,Lower scheduled activity,Lower scheduled activity,True,0
+5298,Higher scheduled activity,Higher scheduled activity,True,1
+5299,Higher scheduled activity,Higher scheduled activity,True,1
+5300,Higher scheduled activity,Higher scheduled activity,True,1
+5301,Lower scheduled activity,Lower scheduled activity,True,0
+5302,Middle range,Middle range,True,0
+5303,Middle range,Middle range,True,0
+5304,Middle range,Higher scheduled activity,False,0
+5305,Middle range,Middle range,True,0
+5306,Middle range,Middle range,True,0
+5307,Middle range,Middle range,True,0
+5308,Lower scheduled activity,Lower scheduled activity,True,0
+5309,Middle range,Middle range,True,0
+5310,Middle range,Middle range,True,0
+5311,Middle range,Middle range,True,0
+5312,Middle range,Middle range,True,0
+5313,Middle range,Middle range,True,0
+5314,Middle range,Higher scheduled activity,False,0
+5315,Middle range,Higher scheduled activity,False,0
+5316,Middle range,Higher scheduled activity,False,0
+5317,Middle range,Middle range,True,0
+5318,Middle range,Middle range,True,0
+5319,Middle range,Middle range,True,0
+5320,Middle range,Higher scheduled activity,False,0
+5321,Middle range,Higher scheduled activity,False,1
+5322,Middle range,Middle range,True,1
+5323,Middle range,Middle range,True,1
+5324,Middle range,Middle range,True,0
+5325,Middle range,Middle range,True,1
+5326,Middle range,Higher scheduled activity,False,1
+5327,Lower scheduled activity,Lower scheduled activity,True,0
+5328,Middle range,Middle range,True,0
+5329,Middle range,Middle range,True,0
+5330,Middle range,Middle range,True,0
+5331,Middle range,Middle range,True,0
+5332,Middle range,Middle range,True,0
+5333,Middle range,Middle range,True,0
+5334,Lower scheduled activity,Lower scheduled activity,True,0
+5335,Higher scheduled activity,Higher scheduled activity,True,1
+5336,Middle range,Lower scheduled activity,False,0
+5337,Middle range,Lower scheduled activity,False,0
+5338,Middle range,Lower scheduled activity,False,0
+5339,Lower scheduled activity,Lower scheduled activity,True,0
+5340,Middle range,Middle range,True,0
+5341,Lower scheduled activity,Lower scheduled activity,True,0
+5342,Higher scheduled activity,Higher scheduled activity,True,1
+5343,Middle range,Middle range,True,0
+5344,Middle range,Higher scheduled activity,False,0
+5345,Lower scheduled activity,Lower scheduled activity,True,0
+5346,Middle range,Middle range,True,0
+5347,Higher scheduled activity,Higher scheduled activity,True,1
+5348,Lower scheduled activity,Lower scheduled activity,True,0
+5349,Middle range,Middle range,True,0
+5350,Higher scheduled activity,Higher scheduled activity,True,1
+5351,Middle range,Middle range,True,0
+5352,Higher scheduled activity,Higher scheduled activity,True,1
+5353,Middle range,Middle range,True,0
+5354,Higher scheduled activity,Higher scheduled activity,True,1
+5355,Middle range,Middle range,True,0
+5356,Middle range,Middle range,True,0
+5357,Middle range,Middle range,True,0
+5358,Middle range,Middle range,True,0
+5359,Middle range,Middle range,True,0
+5360,Lower scheduled activity,Lower scheduled activity,True,0
+5361,Lower scheduled activity,Lower scheduled activity,True,0
+5362,Lower scheduled activity,Lower scheduled activity,True,0
+5363,Middle range,Middle range,True,0
+5364,Middle range,Middle range,True,0
+5365,Middle range,Middle range,True,0
+5366,Middle range,Middle range,True,0
+5367,Middle range,Middle range,True,0
+5368,Middle range,Middle range,True,0
+5369,Middle range,Higher scheduled activity,False,0
+5370,Middle range,Lower scheduled activity,False,0
+5371,Middle range,Middle range,True,0
+5372,Higher scheduled activity,Higher scheduled activity,True,1
+5373,Middle range,Higher scheduled activity,False,0
+5374,Middle range,Middle range,True,0
+5375,Middle range,Middle range,True,0
+5376,Middle range,Middle range,True,0
+5377,Middle range,Middle range,True,0
+5378,Lower scheduled activity,Lower scheduled activity,True,0
+5379,Lower scheduled activity,Lower scheduled activity,True,0
+5380,Lower scheduled activity,Lower scheduled activity,True,0
+5381,Middle range,Higher scheduled activity,False,1
+5382,Middle range,Middle range,True,0
+5383,Middle range,Lower scheduled activity,False,0
+5384,Middle range,Middle range,True,0
+5385,Middle range,Middle range,True,0
+5386,Middle range,Middle range,True,0
+5387,Middle range,Middle range,True,1
+5388,Middle range,Middle range,True,0
+5389,Middle range,Middle range,True,0
+5390,Middle range,Middle range,True,0
+5391,Middle range,Middle range,True,0
+5392,Middle range,Middle range,True,0
+5393,Higher scheduled activity,Higher scheduled activity,True,1
+5394,Middle range,Middle range,True,0
+5395,Lower scheduled activity,Lower scheduled activity,True,0
+5396,Middle range,Middle range,True,0
+5397,Lower scheduled activity,Lower scheduled activity,True,0
+5398,Lower scheduled activity,Lower scheduled activity,True,0
+5399,Middle range,Lower scheduled activity,False,0
+5400,Higher scheduled activity,Higher scheduled activity,True,1
+5401,Lower scheduled activity,Lower scheduled activity,True,0
+5402,Middle range,Middle range,True,0
+5403,Middle range,Middle range,True,0
+5404,Lower scheduled activity,Lower scheduled activity,True,0
+5405,Lower scheduled activity,Lower scheduled activity,True,0
+5406,Middle range,Higher scheduled activity,False,1
+5407,Middle range,Higher scheduled activity,False,1
+5408,Lower scheduled activity,Lower scheduled activity,True,0
+5409,Middle range,Higher scheduled activity,False,1
+5410,Middle range,Middle range,True,0
+5411,Lower scheduled activity,Lower scheduled activity,True,0
+5412,Middle range,Middle range,True,0
+5413,Higher scheduled activity,Higher scheduled activity,True,1
+5414,Middle range,Middle range,True,0
+5415,Lower scheduled activity,Lower scheduled activity,True,0
+5416,Higher scheduled activity,Higher scheduled activity,True,1
+5417,Middle range,Middle range,True,0
+5418,Higher scheduled activity,Higher scheduled activity,True,1
+5419,Higher scheduled activity,Higher scheduled activity,True,1
+5420,Higher scheduled activity,Higher scheduled activity,True,1
+5421,Higher scheduled activity,Higher scheduled activity,True,1
+5422,Higher scheduled activity,Higher scheduled activity,True,0
+5423,Middle range,Higher scheduled activity,False,1
+5424,Lower scheduled activity,Lower scheduled activity,True,0
+5425,Middle range,Middle range,True,0
+5426,Lower scheduled activity,Lower scheduled activity,True,0
+5427,Middle range,Middle range,True,0
+5428,Middle range,Middle range,True,1
+5429,Higher scheduled activity,Higher scheduled activity,True,1
+5430,Higher scheduled activity,Higher scheduled activity,True,1
+5431,Higher scheduled activity,Higher scheduled activity,True,1
+5432,Higher scheduled activity,Higher scheduled activity,True,1
+5433,Higher scheduled activity,Higher scheduled activity,True,1
+5434,Higher scheduled activity,Higher scheduled activity,True,1
+5435,Higher scheduled activity,Higher scheduled activity,True,1
+5436,Higher scheduled activity,Higher scheduled activity,True,1
+5437,Middle range,Lower scheduled activity,False,0
+5438,Middle range,Middle range,True,0
+5439,Middle range,Middle range,True,0
+5440,Middle range,Middle range,True,0
+5441,Middle range,Middle range,True,0
+5442,Middle range,Lower scheduled activity,False,0
+5443,Middle range,Lower scheduled activity,False,0
+5444,Middle range,Middle range,True,0
+5445,Middle range,Middle range,True,0
+5446,Middle range,Higher scheduled activity,False,0
+5447,Middle range,Lower scheduled activity,False,0
+5448,Middle range,Middle range,True,0
+5449,Middle range,Lower scheduled activity,False,0
+5450,Lower scheduled activity,Lower scheduled activity,True,0
+5451,Middle range,Middle range,True,0
+5452,Middle range,Middle range,True,0
+5453,Middle range,Middle range,True,0
+5454,Lower scheduled activity,Lower scheduled activity,True,0
+5455,Lower scheduled activity,Lower scheduled activity,True,0
+5456,Lower scheduled activity,Lower scheduled activity,True,0
+5457,Middle range,Middle range,True,0
+5458,Middle range,Middle range,True,0
+5459,Middle range,Middle range,True,0
+5460,Middle range,Middle range,True,0
+5461,Middle range,Middle range,True,0
+5462,Middle range,Middle range,True,0
+5463,Middle range,Middle range,True,0
+5464,Middle range,Middle range,True,0
+5465,Middle range,Middle range,True,0
+5466,Higher scheduled activity,Higher scheduled activity,True,1
+5467,Middle range,Middle range,True,0
+5468,Middle range,Middle range,True,0
+5469,Middle range,Middle range,True,0
+5470,Middle range,Higher scheduled activity,False,0
+5471,Middle range,Middle range,True,0
+5472,Lower scheduled activity,Lower scheduled activity,True,0
+5473,Higher scheduled activity,Higher scheduled activity,True,1
+5474,Lower scheduled activity,Lower scheduled activity,True,0
+5475,Lower scheduled activity,Lower scheduled activity,True,0
+5476,Higher scheduled activity,Higher scheduled activity,True,1
+5477,Middle range,Middle range,True,1
+5478,Middle range,Higher scheduled activity,False,0
+5479,Middle range,Middle range,True,0
+5480,Middle range,Middle range,True,0
+5481,Higher scheduled activity,Higher scheduled activity,True,1
+5482,Higher scheduled activity,Higher scheduled activity,True,1
+5483,Middle range,Middle range,True,1
+5484,Middle range,Middle range,True,0
+5485,Middle range,Middle range,True,0
+5486,Middle range,Middle range,True,0
+5487,Middle range,Middle range,True,0
+5488,Lower scheduled activity,Lower scheduled activity,True,0
+5489,Middle range,Middle range,True,0
+5490,Middle range,Middle range,True,0
+5491,Middle range,Middle range,True,0
+5492,Lower scheduled activity,Lower scheduled activity,True,0
+5493,Middle range,Middle range,True,1
+5494,Middle range,Middle range,True,1
+5495,Middle range,Middle range,True,1
+5496,Middle range,Middle range,True,0
+5497,Middle range,Middle range,True,0
+5498,Middle range,Middle range,True,0
+5499,Middle range,Middle range,True,0
+5500,Middle range,Middle range,True,0
+5501,Middle range,Middle range,True,0
+5502,Middle range,Middle range,True,0
+5503,Middle range,Middle range,True,0
+5504,Lower scheduled activity,Lower scheduled activity,True,0
+5505,Middle range,Middle range,True,0
+5506,Middle range,Middle range,True,0
+5507,Lower scheduled activity,Lower scheduled activity,True,0
+5508,Higher scheduled activity,Higher scheduled activity,True,1
+5509,Middle range,Middle range,True,0
+5510,Middle range,Higher scheduled activity,False,0
+5511,Lower scheduled activity,Lower scheduled activity,True,0
+5512,Middle range,Middle range,True,0
+5513,Middle range,Middle range,True,1
+5514,Middle range,Higher scheduled activity,False,0
+5515,Middle range,Middle range,True,0
+5516,Middle range,Middle range,True,0
+5517,Middle range,Middle range,True,1
+5518,Middle range,Middle range,True,0
+5519,Middle range,Middle range,True,0
+5520,Middle range,Middle range,True,0
+5521,Middle range,Middle range,True,0
+5522,Middle range,Higher scheduled activity,False,0
+5523,Lower scheduled activity,Lower scheduled activity,True,0
+5524,Middle range,Middle range,True,1
+5525,Middle range,Middle range,True,0
+5526,Lower scheduled activity,Lower scheduled activity,True,0
+5527,Middle range,Middle range,True,0
+5528,Middle range,Middle range,True,0
+5529,Middle range,Middle range,True,0
+5530,Middle range,Middle range,True,1
+5531,Middle range,Middle range,True,0
+5532,Lower scheduled activity,Lower scheduled activity,True,0
+5533,Middle range,Lower scheduled activity,False,0
+5534,Higher scheduled activity,Higher scheduled activity,True,1
+5535,Middle range,Middle range,True,0
+5536,Middle range,Higher scheduled activity,False,1
+5537,Lower scheduled activity,Lower scheduled activity,True,0
+5538,Lower scheduled activity,Lower scheduled activity,True,0
+5539,Lower scheduled activity,Lower scheduled activity,True,0
+5540,Lower scheduled activity,Lower scheduled activity,True,0
+5541,Lower scheduled activity,Lower scheduled activity,True,0
+5542,Middle range,Middle range,True,0
+5543,Middle range,Middle range,True,0
+5544,Lower scheduled activity,Lower scheduled activity,True,0
+5545,Lower scheduled activity,Lower scheduled activity,True,0
+5546,Middle range,Middle range,True,0
+5547,Middle range,Middle range,True,0
+5548,Middle range,Middle range,True,0
+5549,Lower scheduled activity,Lower scheduled activity,True,0
+5550,Middle range,Middle range,True,0
+5551,Lower scheduled activity,Lower scheduled activity,True,0
+5552,Middle range,Lower scheduled activity,False,0
+5553,Higher scheduled activity,Higher scheduled activity,True,1
+5554,Middle range,Middle range,True,0
+5555,Lower scheduled activity,Lower scheduled activity,True,0
+5556,Middle range,Higher scheduled activity,False,0
+5557,Middle range,Middle range,True,0
+5558,Middle range,Middle range,True,0
+5559,Higher scheduled activity,Higher scheduled activity,True,1
+5560,Higher scheduled activity,Higher scheduled activity,True,1
+5561,Middle range,Middle range,True,0
+5562,Middle range,Middle range,True,0
+5563,Middle range,Higher scheduled activity,False,0
+5564,Middle range,Middle range,True,0
+5565,Higher scheduled activity,Higher scheduled activity,True,1
+5566,Middle range,Higher scheduled activity,False,0
+5567,Middle range,Middle range,True,0
+5568,Lower scheduled activity,Lower scheduled activity,True,0
+5569,Lower scheduled activity,Lower scheduled activity,True,0
+5570,Middle range,Middle range,True,0
+5571,Lower scheduled activity,Lower scheduled activity,True,0
+5572,Middle range,Middle range,True,0
+5573,Middle range,Middle range,True,0
+5574,Higher scheduled activity,Higher scheduled activity,True,1
+5575,Higher scheduled activity,Higher scheduled activity,True,1
+5576,Middle range,Middle range,True,1
+5577,Middle range,Middle range,True,0
+5578,Middle range,Middle range,True,0
+5579,Middle range,Middle range,True,0
+5580,Lower scheduled activity,Lower scheduled activity,True,0
+5581,Lower scheduled activity,Lower scheduled activity,True,0
+5582,Lower scheduled activity,Lower scheduled activity,True,0
+5583,Lower scheduled activity,Lower scheduled activity,True,0
+5584,Middle range,Middle range,True,0
+5585,Middle range,Middle range,True,0
+5586,Middle range,Higher scheduled activity,False,0
+5587,Middle range,Middle range,True,0
+5588,Middle range,Higher scheduled activity,False,0
+5589,Middle range,Higher scheduled activity,False,0
+5590,Middle range,Higher scheduled activity,False,1
+5591,Middle range,Higher scheduled activity,False,0
+5592,Middle range,Higher scheduled activity,False,0
+5593,Middle range,Middle range,True,0
+5594,Middle range,Middle range,True,0
+5595,Middle range,Higher scheduled activity,False,0
+5596,Higher scheduled activity,Higher scheduled activity,True,1
+5597,Higher scheduled activity,Higher scheduled activity,True,1
+5598,Higher scheduled activity,Higher scheduled activity,True,1
+5599,Lower scheduled activity,Lower scheduled activity,True,0
+5600,Middle range,Middle range,True,0
+5601,Middle range,Middle range,True,0
+5602,Middle range,Higher scheduled activity,False,0
+5603,Middle range,Middle range,True,0
+5604,Middle range,Middle range,True,0
+5605,Middle range,Middle range,True,0
+5606,Middle range,Middle range,True,0
+5607,Middle range,Middle range,True,0
+5608,Lower scheduled activity,Lower scheduled activity,True,0
+5609,Middle range,Higher scheduled activity,False,1
+5610,Middle range,Higher scheduled activity,False,1
+5611,Middle range,Middle range,True,0
+5612,Middle range,Middle range,True,0
+5613,Middle range,Middle range,True,0
+5614,Middle range,Middle range,True,0
+5615,Lower scheduled activity,Lower scheduled activity,True,0
+5616,Middle range,Middle range,True,0
+5617,Middle range,Middle range,True,0
+5618,Middle range,Higher scheduled activity,False,0
+5619,Lower scheduled activity,Lower scheduled activity,True,0
+5620,Middle range,Middle range,True,0
+5621,Higher scheduled activity,Higher scheduled activity,True,1
+5622,Middle range,Middle range,True,0
+5623,Middle range,Middle range,True,0
+5624,Middle range,Middle range,True,0
+5625,Middle range,Middle range,True,0
+5626,Middle range,Middle range,True,0
+5627,Middle range,Higher scheduled activity,False,0
+5628,Lower scheduled activity,Lower scheduled activity,True,0
+5629,Middle range,Middle range,True,0
+5630,Middle range,Middle range,True,0
+5631,Middle range,Middle range,True,0
+5632,Middle range,Middle range,True,0
+5633,Higher scheduled activity,Higher scheduled activity,True,1
+5634,Middle range,Middle range,True,0
+5635,Lower scheduled activity,Lower scheduled activity,True,0
+5636,Higher scheduled activity,Higher scheduled activity,True,1
+5637,Higher scheduled activity,Higher scheduled activity,True,1
+5638,Higher scheduled activity,Higher scheduled activity,True,1
+5639,Middle range,Middle range,True,0
+5640,Middle range,Middle range,True,0
+5641,Middle range,Middle range,True,0
+5642,Middle range,Middle range,True,0
+5643,Middle range,Higher scheduled activity,False,0
+5644,Middle range,Middle range,True,0
+5645,Middle range,Middle range,True,0
+5646,Middle range,Middle range,True,0
+5647,Middle range,Middle range,True,0
+5648,Middle range,Middle range,True,1
+5649,Middle range,Middle range,True,0
+5650,Lower scheduled activity,Lower scheduled activity,True,0
+5651,Middle range,Middle range,True,0
+5652,Middle range,Middle range,True,0
+5653,Higher scheduled activity,Higher scheduled activity,True,0
+5654,Middle range,Lower scheduled activity,False,0
+5655,Higher scheduled activity,Higher scheduled activity,True,1
+5656,Higher scheduled activity,Higher scheduled activity,True,1
+5657,Higher scheduled activity,Higher scheduled activity,True,1
+5658,Higher scheduled activity,Higher scheduled activity,True,1
+5659,Middle range,Middle range,True,1
+5660,Middle range,Middle range,True,0
+5661,Middle range,Middle range,True,0
+5662,Middle range,Middle range,True,0
+5663,Middle range,Middle range,True,0
+5664,Higher scheduled activity,Higher scheduled activity,True,1
+5665,Lower scheduled activity,Lower scheduled activity,True,0
+5666,Middle range,Middle range,True,0
+5667,Middle range,Middle range,True,0
+5668,Middle range,Middle range,True,0
+5669,Lower scheduled activity,Lower scheduled activity,True,0
+5670,Lower scheduled activity,Lower scheduled activity,True,0
+5671,Middle range,Middle range,True,1
+5672,Middle range,Middle range,True,0
+5673,Middle range,Higher scheduled activity,False,0
+5674,Middle range,Middle range,True,0
+5675,Middle range,Middle range,True,0
+5676,Lower scheduled activity,Lower scheduled activity,True,0
+5677,Middle range,Middle range,True,0
+5678,Higher scheduled activity,Higher scheduled activity,True,1
+5679,Higher scheduled activity,Higher scheduled activity,True,1
+5680,Middle range,Middle range,True,0
+5681,Middle range,Middle range,True,0
+5682,Middle range,Middle range,True,0
+5683,Middle range,Middle range,True,0
+5684,Middle range,Middle range,True,0
+5685,Middle range,Middle range,True,0
+5686,Middle range,Higher scheduled activity,False,1
+5687,Middle range,Middle range,True,1
+5688,Middle range,Higher scheduled activity,False,0
+5689,Middle range,Middle range,True,0
+5690,Middle range,Middle range,True,1
+5691,Middle range,Lower scheduled activity,False,0
+5692,Lower scheduled activity,Lower scheduled activity,True,0
+5693,Middle range,Middle range,True,0
+5694,Lower scheduled activity,Lower scheduled activity,True,0
+5695,Middle range,Middle range,True,0
+5696,Middle range,Middle range,True,1
+5697,Higher scheduled activity,Higher scheduled activity,True,1
+5698,Lower scheduled activity,Lower scheduled activity,True,0
+5699,Middle range,Higher scheduled activity,False,1
+5700,Lower scheduled activity,Lower scheduled activity,True,0
+5701,Middle range,Higher scheduled activity,False,1
+5702,Middle range,Middle range,True,0
+5703,Middle range,Middle range,True,0
+5704,Lower scheduled activity,Lower scheduled activity,True,0
+5705,Middle range,Middle range,True,0
+5706,Middle range,Middle range,True,0
+5707,Middle range,Middle range,True,0
+5708,Middle range,Middle range,True,0
+5709,Lower scheduled activity,Lower scheduled activity,True,0
+5710,Higher scheduled activity,Higher scheduled activity,True,1
+5711,Lower scheduled activity,Lower scheduled activity,True,0
+5712,Middle range,Middle range,True,1
+5713,Middle range,Middle range,True,1
+5714,Middle range,Middle range,True,0
+5715,Higher scheduled activity,Higher scheduled activity,True,1
+5716,Middle range,Middle range,True,0
+5717,Lower scheduled activity,Lower scheduled activity,True,0
+5718,Middle range,Higher scheduled activity,False,0
+5719,Middle range,Middle range,True,0
+5720,Middle range,Middle range,True,0
+5721,Higher scheduled activity,Higher scheduled activity,True,1
+5722,Higher scheduled activity,Higher scheduled activity,True,1
+5723,Lower scheduled activity,Lower scheduled activity,True,0
+5724,Lower scheduled activity,Lower scheduled activity,True,0
+5725,Lower scheduled activity,Lower scheduled activity,True,0
+5726,Lower scheduled activity,Lower scheduled activity,True,0
+5727,Lower scheduled activity,Lower scheduled activity,True,0
+5728,Middle range,Middle range,True,0
+5729,Middle range,Middle range,True,0
+5730,Middle range,Higher scheduled activity,False,0
+5731,Middle range,Higher scheduled activity,False,0
+5732,Middle range,Middle range,True,0
+5733,Middle range,Middle range,True,0
+5734,Middle range,Middle range,True,0
+5735,Middle range,Middle range,True,0
+5736,Middle range,Middle range,True,1
+5737,Middle range,Lower scheduled activity,False,0
+5738,Middle range,Middle range,True,1
+5739,Middle range,Middle range,True,0
+5740,Middle range,Middle range,True,0
+5741,Middle range,Middle range,True,1
+5742,Higher scheduled activity,Higher scheduled activity,True,1
+5743,Lower scheduled activity,Lower scheduled activity,True,0
+5744,Lower scheduled activity,Lower scheduled activity,True,0
+5745,Lower scheduled activity,Lower scheduled activity,True,0
+5746,Middle range,Middle range,True,0
+5747,Middle range,Lower scheduled activity,False,0
+5748,Middle range,Middle range,True,0
+5749,Lower scheduled activity,Lower scheduled activity,True,0
+5750,Middle range,Middle range,True,0
+5751,Lower scheduled activity,Lower scheduled activity,True,0
+5752,Higher scheduled activity,Higher scheduled activity,True,1
+5753,Higher scheduled activity,Higher scheduled activity,True,1
+5754,Higher scheduled activity,Higher scheduled activity,True,1
+5755,Lower scheduled activity,Lower scheduled activity,True,0
+5756,Lower scheduled activity,Lower scheduled activity,True,0
+5757,Middle range,Middle range,True,0
+5758,Middle range,Middle range,True,1
+5759,Middle range,Higher scheduled activity,False,1
+5760,Lower scheduled activity,Lower scheduled activity,True,0
+5761,Middle range,Middle range,True,0
+5762,Middle range,Higher scheduled activity,False,0
+5763,Lower scheduled activity,Lower scheduled activity,True,0
+5764,Lower scheduled activity,Lower scheduled activity,True,0
+5765,Middle range,Higher scheduled activity,False,1
+5766,Higher scheduled activity,Higher scheduled activity,True,1
+5767,Middle range,Higher scheduled activity,False,1
+5768,Higher scheduled activity,Higher scheduled activity,True,1
+5769,Middle range,Higher scheduled activity,False,0
+5770,Middle range,Higher scheduled activity,False,0
+5771,Middle range,Higher scheduled activity,False,0
+5772,Middle range,Middle range,True,0
+5773,Middle range,Middle range,True,0
+5774,Middle range,Higher scheduled activity,False,0
+5775,Lower scheduled activity,Lower scheduled activity,True,0
+5776,Middle range,Middle range,True,0
+5777,Middle range,Middle range,True,0
+5778,Middle range,Middle range,True,0
+5779,Middle range,Middle range,True,0
+5780,Lower scheduled activity,Lower scheduled activity,True,0
+5781,Middle range,Higher scheduled activity,False,0
+5782,Higher scheduled activity,Higher scheduled activity,True,0
+5783,Middle range,Higher scheduled activity,False,0
+5784,Middle range,Middle range,True,0
+5785,Middle range,Higher scheduled activity,False,0
+5786,Middle range,Middle range,True,0
+5787,Middle range,Higher scheduled activity,False,0
+5788,Middle range,Middle range,True,1
+5789,Middle range,Middle range,True,1
+5790,Middle range,Middle range,True,1
+5791,Middle range,Middle range,True,0
+5792,Middle range,Higher scheduled activity,False,1
+5793,Higher scheduled activity,Higher scheduled activity,True,1
+5794,Lower scheduled activity,Lower scheduled activity,True,0
+5795,Middle range,Middle range,True,0
+5796,Middle range,Middle range,True,0
+5797,Middle range,Middle range,True,0
+5798,Middle range,Middle range,True,0
+5799,Middle range,Middle range,True,0
+5800,Middle range,Middle range,True,0
+5801,Lower scheduled activity,Lower scheduled activity,True,0
+5802,Higher scheduled activity,Higher scheduled activity,True,1
+5803,Middle range,Lower scheduled activity,False,0
+5804,Middle range,Lower scheduled activity,False,0
+5805,Middle range,Middle range,True,0
+5806,Lower scheduled activity,Lower scheduled activity,True,0
+5807,Middle range,Middle range,True,0
+5808,Lower scheduled activity,Lower scheduled activity,True,0
+5809,Middle range,Higher scheduled activity,False,1
+5810,Middle range,Middle range,True,0
+5811,Middle range,Middle range,True,0
+5812,Middle range,Middle range,True,0
+5813,Middle range,Middle range,True,0
+5814,Middle range,Higher scheduled activity,False,1
+5815,Lower scheduled activity,Lower scheduled activity,True,0
+5816,Middle range,Higher scheduled activity,False,0
+5817,Higher scheduled activity,Higher scheduled activity,True,1
+5818,Middle range,Middle range,True,0
+5819,Higher scheduled activity,Higher scheduled activity,True,1
+5820,Middle range,Middle range,True,0
+5821,Higher scheduled activity,Higher scheduled activity,True,1
+5822,Middle range,Middle range,True,0
+5823,Middle range,Higher scheduled activity,False,0
+5824,Lower scheduled activity,Lower scheduled activity,True,0
+5825,Middle range,Middle range,True,0
+5826,Middle range,Middle range,True,0
+5827,Lower scheduled activity,Lower scheduled activity,True,0
+5828,Lower scheduled activity,Lower scheduled activity,True,0
+5829,Lower scheduled activity,Lower scheduled activity,True,0
+5830,Middle range,Middle range,True,0
+5831,Higher scheduled activity,Higher scheduled activity,True,0
+5832,Middle range,Middle range,True,0
+5833,Middle range,Middle range,True,0
+5834,Middle range,Middle range,True,0
+5835,Middle range,Middle range,True,0
+5836,Middle range,Higher scheduled activity,False,0
+5837,Middle range,Lower scheduled activity,False,0
+5838,Lower scheduled activity,Lower scheduled activity,True,0
+5839,Higher scheduled activity,Higher scheduled activity,True,1
+5840,Middle range,Higher scheduled activity,False,0
+5841,Middle range,Higher scheduled activity,False,0
+5842,Middle range,Middle range,True,0
+5843,Middle range,Higher scheduled activity,False,0
+5844,Middle range,Middle range,True,0
+5845,Middle range,Middle range,True,0
+5846,Lower scheduled activity,Lower scheduled activity,True,0
+5847,Lower scheduled activity,Lower scheduled activity,True,0
+5848,Middle range,Middle range,True,1
+5849,Middle range,Middle range,True,0
+5850,Middle range,Lower scheduled activity,False,0
+5851,Higher scheduled activity,Higher scheduled activity,True,0
+5852,Middle range,Middle range,True,0
+5853,Middle range,Middle range,True,0
+5854,Middle range,Middle range,True,0
+5855,Lower scheduled activity,Lower scheduled activity,True,0
+5856,Middle range,Middle range,True,0
+5857,Middle range,Middle range,True,0
+5858,Lower scheduled activity,Lower scheduled activity,True,0
+5859,Middle range,Middle range,True,0
+5860,Higher scheduled activity,Higher scheduled activity,True,1
+5861,Middle range,Middle range,True,0
+5862,Lower scheduled activity,Lower scheduled activity,True,0
+5863,Middle range,Middle range,True,0
+5864,Lower scheduled activity,Lower scheduled activity,True,0
+5865,Lower scheduled activity,Lower scheduled activity,True,0
+5866,Middle range,Lower scheduled activity,False,0
+5867,Higher scheduled activity,Higher scheduled activity,True,1
+5868,Lower scheduled activity,Lower scheduled activity,True,0
+5869,Middle range,Middle range,True,0
+5870,Lower scheduled activity,Lower scheduled activity,True,0
+5871,Middle range,Middle range,True,0
+5872,Lower scheduled activity,Lower scheduled activity,True,0
+5873,Higher scheduled activity,Higher scheduled activity,True,1
+5874,Middle range,Higher scheduled activity,False,1
+5875,Lower scheduled activity,Lower scheduled activity,True,0
+5876,Middle range,Higher scheduled activity,False,1
+5877,Middle range,Middle range,True,0
+5878,Lower scheduled activity,Lower scheduled activity,True,0
+5879,Middle range,Middle range,True,0
+5880,Middle range,Higher scheduled activity,False,1
+5881,Middle range,Middle range,True,0
+5882,Lower scheduled activity,Lower scheduled activity,True,0
+5883,Middle range,Middle range,True,1
+5884,Middle range,Middle range,True,0
+5885,Higher scheduled activity,Higher scheduled activity,True,1
+5886,Higher scheduled activity,Higher scheduled activity,True,1
+5887,Lower scheduled activity,Lower scheduled activity,True,0
+5888,Lower scheduled activity,Lower scheduled activity,True,0
+5889,Middle range,Middle range,True,0
+5890,Middle range,Middle range,True,0
+5891,Middle range,Higher scheduled activity,False,0
+5892,Middle range,Middle range,True,0
+5893,Lower scheduled activity,Lower scheduled activity,True,0
+5894,Middle range,Middle range,True,0
+5895,Middle range,Higher scheduled activity,False,1
+5896,Higher scheduled activity,Higher scheduled activity,True,1
+5897,Higher scheduled activity,Higher scheduled activity,True,1
+5898,Higher scheduled activity,Higher scheduled activity,True,1
+5899,Higher scheduled activity,Higher scheduled activity,True,1
+5900,Middle range,Higher scheduled activity,False,1
+5901,Higher scheduled activity,Higher scheduled activity,True,1
+5902,Higher scheduled activity,Higher scheduled activity,True,0
+5903,Middle range,Middle range,True,1
+5904,Higher scheduled activity,Higher scheduled activity,True,1
+5905,Lower scheduled activity,Lower scheduled activity,True,0
+5906,Middle range,Middle range,True,0
+5907,Middle range,Middle range,True,0
+5908,Middle range,Middle range,True,0
+5909,Lower scheduled activity,Lower scheduled activity,True,0
+5910,Lower scheduled activity,Lower scheduled activity,True,0
+5911,Middle range,Middle range,True,0
+5912,Middle range,Lower scheduled activity,False,0
+5913,Middle range,Lower scheduled activity,False,0
+5914,Middle range,Middle range,True,0
+5915,Middle range,Lower scheduled activity,False,0
+5916,Lower scheduled activity,Lower scheduled activity,True,0
+5917,Middle range,Middle range,True,0
+5918,Middle range,Middle range,True,0
+5919,Middle range,Middle range,True,0
+5920,Middle range,Middle range,True,0
+5921,Middle range,Middle range,True,0
+5922,Middle range,Middle range,True,0
+5923,Middle range,Middle range,True,0
+5924,Middle range,Middle range,True,0
+5925,Middle range,Middle range,True,0
+5926,Lower scheduled activity,Lower scheduled activity,True,0
+5927,Lower scheduled activity,Lower scheduled activity,True,0
+5928,Lower scheduled activity,Lower scheduled activity,True,0
+5929,Lower scheduled activity,Lower scheduled activity,True,0
+5930,Lower scheduled activity,Lower scheduled activity,True,0
+5931,Lower scheduled activity,Lower scheduled activity,True,0
+5932,Lower scheduled activity,Lower scheduled activity,True,0
+5933,Lower scheduled activity,Lower scheduled activity,True,0
+5934,Middle range,Middle range,True,0
+5935,Middle range,Middle range,True,0
+5936,Middle range,Middle range,True,0
+5937,Middle range,Middle range,True,0
+5938,Middle range,Middle range,True,0
+5939,Middle range,Middle range,True,0
+5940,Middle range,Middle range,True,0
+5941,Middle range,Middle range,True,0
+5942,Middle range,Middle range,True,0
+5943,Middle range,Middle range,True,0
+5944,Middle range,Middle range,True,0
+5945,Middle range,Middle range,True,0
+5946,Middle range,Middle range,True,0
+5947,Middle range,Lower scheduled activity,False,0
+5948,Middle range,Middle range,True,0
+5949,Middle range,Lower scheduled activity,False,0
+5950,Middle range,Lower scheduled activity,False,0
+5951,Middle range,Middle range,True,0
+5952,Middle range,Middle range,True,0
+5953,Middle range,Middle range,True,0
+5954,Middle range,Middle range,True,0
+5955,Middle range,Middle range,True,0
+5956,Middle range,Higher scheduled activity,False,1
+5957,Middle range,Higher scheduled activity,False,1
+5958,Middle range,Higher scheduled activity,False,1
+5959,Lower scheduled activity,Lower scheduled activity,True,0
+5960,Lower scheduled activity,Lower scheduled activity,True,0
+5961,Lower scheduled activity,Lower scheduled activity,True,0
+5962,Middle range,Higher scheduled activity,False,0
+5963,Middle range,Middle range,True,0
+5964,Middle range,Middle range,True,1
+5965,Middle range,Higher scheduled activity,False,0
+5966,Middle range,Middle range,True,0
+5967,Middle range,Middle range,True,0
+5968,Middle range,Middle range,True,0
+5969,Middle range,Middle range,True,0
+5970,Middle range,Middle range,True,0
+5971,Middle range,Middle range,True,0
+5972,Middle range,Middle range,True,0
+5973,Lower scheduled activity,Lower scheduled activity,True,0
+5974,Middle range,Middle range,True,0
+5975,Middle range,Higher scheduled activity,False,0
+5976,Lower scheduled activity,Lower scheduled activity,True,0
+5977,Middle range,Middle range,True,0
+5978,Middle range,Middle range,True,0
+5979,Middle range,Higher scheduled activity,False,0
+5980,Lower scheduled activity,Lower scheduled activity,True,0
+5981,Middle range,Middle range,True,0
+5982,Middle range,Middle range,True,1
+5983,Middle range,Middle range,True,0
+5984,Middle range,Middle range,True,0
+5985,Middle range,Middle range,True,0
+5986,Lower scheduled activity,Lower scheduled activity,True,0
+5987,Middle range,Higher scheduled activity,False,0
+5988,Lower scheduled activity,Lower scheduled activity,True,0
+5989,Middle range,Middle range,True,0
+5990,Middle range,Middle range,True,0
+5991,Middle range,Middle range,True,0
+5992,Middle range,Middle range,True,0
+5993,Middle range,Middle range,True,0
+5994,Middle range,Middle range,True,0
+5995,Middle range,Middle range,True,1
+5996,Middle range,Middle range,True,0
+5997,Middle range,Middle range,True,0
+5998,Middle range,Middle range,True,0
+5999,Lower scheduled activity,Lower scheduled activity,True,0
+6000,Middle range,Lower scheduled activity,False,0
+6001,Middle range,Middle range,True,1
+10001,Middle range,Middle range,True,0
+10004,Middle range,Middle range,True,0
+10006,Middle range,Middle range,True,0
+10007,Middle range,Middle range,True,0
+10011,Middle range,Middle range,True,0
+10014,Higher scheduled activity,Higher scheduled activity,True,0
+10015,Middle range,Middle range,True,0
+10016,Middle range,Middle range,True,0
+10017,Middle range,Middle range,True,0
+10018,Middle range,Middle range,True,0
+10019,Middle range,Middle range,True,0
+10021,Middle range,Middle range,True,0
+10023,Middle range,Middle range,True,1
+10024,Middle range,Middle range,True,0
+10025,Middle range,Middle range,True,0
+10026,Middle range,Higher scheduled activity,False,0
+10028,Middle range,Middle range,True,0
+10029,Middle range,Middle range,True,0
+10032,Middle range,Middle range,True,0
+10034,Middle range,Middle range,True,0
+10036,Middle range,Middle range,True,0
+10037,Middle range,Middle range,True,0
+10038,Middle range,Middle range,True,0
+10039,Middle range,Middle range,True,0
+10040,Middle range,Middle range,True,0
+10041,Lower scheduled activity,Lower scheduled activity,True,0
+10045,Middle range,Middle range,True,0
+10046,Middle range,Middle range,True,0
+10049,Middle range,Middle range,True,0
+10057,Middle range,Middle range,True,0
+10060,Middle range,Lower scheduled activity,False,0
+10062,Middle range,Middle range,True,1
+10063,Lower scheduled activity,Lower scheduled activity,True,0
+10066,Middle range,Middle range,True,1
+10067,Higher scheduled activity,Higher scheduled activity,True,1
+10070,Middle range,Middle range,True,0
+10074,Middle range,Middle range,True,0
+10077,Middle range,Higher scheduled activity,False,0
+10079,Middle range,Middle range,True,0
+10080,Middle range,Middle range,True,0
+10081,Higher scheduled activity,Higher scheduled activity,True,1
+10082,Higher scheduled activity,Higher scheduled activity,True,1
+10085,Middle range,Middle range,True,0
+10088,Higher scheduled activity,Higher scheduled activity,True,1
+10089,Middle range,Middle range,True,0
+10091,Middle range,Middle range,True,0
+10092,Middle range,Middle range,True,0
+10094,Middle range,Middle range,True,0
+10098,Middle range,Middle range,True,0
+10103,Middle range,Middle range,True,0
+10104,Middle range,Middle range,True,0
+10108,Middle range,Middle range,True,0
+10109,Middle range,Higher scheduled activity,False,0
+10112,Middle range,Middle range,True,0
+10114,Middle range,Higher scheduled activity,False,0
+10115,Middle range,Higher scheduled activity,False,0
+10116,Middle range,Higher scheduled activity,False,0
+10118,Lower scheduled activity,Lower scheduled activity,True,0
+10119,Middle range,Middle range,True,0
+10120,Lower scheduled activity,Lower scheduled activity,True,0
+10121,Middle range,Middle range,True,0
+10122,Middle range,Middle range,True,0
+10123,Middle range,Middle range,True,0
+10124,Middle range,Middle range,True,1
+10126,Middle range,Higher scheduled activity,False,0
+10127,Middle range,Middle range,True,0
+10128,Middle range,Middle range,True,0
+10130,Middle range,Middle range,True,0
+10131,Middle range,Middle range,True,0
+10141,Middle range,Middle range,True,0
+10143,Middle range,Middle range,True,0
+10145,Middle range,Middle range,True,0
+10153,Lower scheduled activity,Lower scheduled activity,True,0
+10154,Middle range,Middle range,True,0
+10155,Middle range,Middle range,True,0
+10156,Middle range,Middle range,True,0
+10157,Middle range,Middle range,True,0
+10160,Middle range,Middle range,True,0
+10161,Lower scheduled activity,Lower scheduled activity,True,0
+10163,Middle range,Middle range,True,0
+10166,Middle range,Middle range,True,0
+10167,Middle range,Middle range,True,0
+10168,Middle range,Middle range,True,0
+10169,Lower scheduled activity,Lower scheduled activity,True,0
+10170,Middle range,Middle range,True,0
+10171,Middle range,Middle range,True,0
+10172,Middle range,Middle range,True,0
+10173,Middle range,Middle range,True,0
+10174,Middle range,Middle range,True,0
+10175,Lower scheduled activity,Lower scheduled activity,True,0
+10176,Middle range,Middle range,True,0
+10177,Middle range,Middle range,True,0
+10178,Middle range,Middle range,True,0
+10179,Middle range,Middle range,True,0
+10180,Middle range,Middle range,True,0
+10181,Middle range,Middle range,True,0
+10182,Middle range,Middle range,True,0
+10183,Middle range,Middle range,True,0
+10184,Middle range,Middle range,True,0
+10185,Middle range,Higher scheduled activity,False,0
+10186,Middle range,Middle range,True,0
+10187,Middle range,Middle range,True,0
+10188,Middle range,Middle range,True,0
+10189,Middle range,Middle range,True,0
+10190,Middle range,Higher scheduled activity,False,0
+10191,Middle range,Middle range,True,0
+10192,Middle range,Middle range,True,0
+10193,Middle range,Middle range,True,0
+10194,Middle range,Middle range,True,0
+10195,Lower scheduled activity,Lower scheduled activity,True,0
+10196,Lower scheduled activity,Lower scheduled activity,True,0
+10197,Lower scheduled activity,Lower scheduled activity,True,0
+10198,Lower scheduled activity,Lower scheduled activity,True,0
+10199,Middle range,Middle range,True,0
+10200,Middle range,Middle range,True,0
+10201,Middle range,Middle range,True,0
+10202,Middle range,Middle range,True,0
+10203,Middle range,Higher scheduled activity,False,0
+10204,Middle range,Higher scheduled activity,False,0
+10205,Middle range,Middle range,True,0
+10206,Middle range,Higher scheduled activity,False,0
+10207,Middle range,Middle range,True,0
+10208,Middle range,Middle range,True,0
+10209,Middle range,Higher scheduled activity,False,0
+10210,Middle range,Higher scheduled activity,False,0
+10211,Middle range,Middle range,True,0
+10212,Middle range,Middle range,True,0
+10213,Middle range,Middle range,True,0
+10214,Middle range,Middle range,True,0
+10215,Middle range,Middle range,True,0
+10216,Middle range,Middle range,True,0
+10217,Higher scheduled activity,Higher scheduled activity,True,1
+10218,Middle range,Middle range,True,0
+10219,Lower scheduled activity,Lower scheduled activity,True,0
+10220,Middle range,Higher scheduled activity,False,0
+10221,Middle range,Middle range,True,0
+10222,Middle range,Higher scheduled activity,False,0
+10223,Middle range,Higher scheduled activity,False,0
+10224,Higher scheduled activity,Higher scheduled activity,True,0
+10225,Middle range,Middle range,True,0
+10226,Middle range,Middle range,True,0
+10227,Middle range,Lower scheduled activity,False,0
+10228,Lower scheduled activity,Lower scheduled activity,True,0
+10229,Middle range,Middle range,True,0
+10230,Middle range,Lower scheduled activity,False,0
+10231,Middle range,Lower scheduled activity,False,0
+10232,Middle range,Middle range,True,0
+10233,Middle range,Middle range,True,0
+10234,Middle range,Middle range,True,0
+10235,Middle range,Middle range,True,0
+10236,Middle range,Middle range,True,0
+10237,Middle range,Middle range,True,0
+10238,Middle range,Middle range,True,0
+10239,Middle range,Middle range,True,0
+10240,Middle range,Middle range,True,0
+10241,Middle range,Middle range,True,0
+10242,Middle range,Middle range,True,0
+10243,Middle range,Middle range,True,0
+10244,Middle range,Higher scheduled activity,False,0
+10245,Middle range,Middle range,True,0
+10246,Middle range,Middle range,True,0
+10247,Middle range,Middle range,True,0
+10248,Middle range,Middle range,True,0
+10249,Middle range,Middle range,True,0
+10250,Middle range,Middle range,True,0
+10251,Middle range,Middle range,True,0
+10252,Middle range,Middle range,True,0
+10253,Middle range,Middle range,True,0
+10254,Middle range,Middle range,True,0
+10255,Middle range,Middle range,True,0
+10256,Middle range,Middle range,True,0
+10257,Middle range,Higher scheduled activity,False,0
+10258,Middle range,Middle range,True,0
+10259,Middle range,Middle range,True,0
+10260,Middle range,Middle range,True,0
+10261,Middle range,Middle range,True,0
+10262,Middle range,Middle range,True,0
+10263,Middle range,Middle range,True,0
+10264,Middle range,Middle range,True,0
+10265,Middle range,Middle range,True,0
+10266,Lower scheduled activity,Lower scheduled activity,True,0
+10267,Lower scheduled activity,Lower scheduled activity,True,0
+10268,Lower scheduled activity,Lower scheduled activity,True,0
+10269,Lower scheduled activity,Lower scheduled activity,True,0
+10270,Middle range,Middle range,True,0
+10271,Middle range,Middle range,True,0
+10272,Lower scheduled activity,Lower scheduled activity,True,0
+10273,Lower scheduled activity,Lower scheduled activity,True,0
+10274,Middle range,Middle range,True,0
+10275,Lower scheduled activity,Lower scheduled activity,True,0
+10276,Lower scheduled activity,Lower scheduled activity,True,0
+10277,Lower scheduled activity,Lower scheduled activity,True,0
+10278,Middle range,Middle range,True,0
+10279,Middle range,Middle range,True,0
+10280,Middle range,Middle range,True,0
+10281,Lower scheduled activity,Lower scheduled activity,True,0
+10282,Middle range,Middle range,True,0
+10283,Middle range,Middle range,True,0
+10284,Middle range,Middle range,True,0
+10285,Middle range,Middle range,True,0
+10286,Middle range,Middle range,True,0
+10287,Middle range,Middle range,True,0
+10288,Middle range,Lower scheduled activity,False,0
+10289,Middle range,Middle range,True,0
+10290,Middle range,Lower scheduled activity,False,0
+10291,Middle range,Middle range,True,0
+10292,Middle range,Middle range,True,0
+10293,Middle range,Middle range,True,0
+10294,Middle range,Lower scheduled activity,False,0
+10295,Middle range,Middle range,True,0
+10296,Middle range,Higher scheduled activity,False,0
+10297,Middle range,Middle range,True,0
+10298,Middle range,Middle range,True,0
+10299,Lower scheduled activity,Lower scheduled activity,True,0
+10300,Lower scheduled activity,Lower scheduled activity,True,0
+10301,Middle range,Middle range,True,0
+10302,Middle range,Middle range,True,0
+10303,Middle range,Middle range,True,0
+10304,Middle range,Middle range,True,0
+10305,Lower scheduled activity,Lower scheduled activity,True,0
+10306,Middle range,Middle range,True,0
+10307,Middle range,Middle range,True,0
+10308,Lower scheduled activity,Lower scheduled activity,True,0
+10309,Middle range,Middle range,True,0
+10310,Middle range,Middle range,True,0
+10311,Middle range,Middle range,True,0
+10312,Middle range,Middle range,True,1
+10313,Middle range,Middle range,True,0
+10314,Middle range,Middle range,True,0
+10315,Middle range,Middle range,True,0
+10316,Middle range,Lower scheduled activity,False,0
+10317,Lower scheduled activity,Lower scheduled activity,True,0
+10318,Lower scheduled activity,Lower scheduled activity,True,0
+10319,Middle range,Middle range,True,0
+10320,Lower scheduled activity,Lower scheduled activity,True,0
+10321,Lower scheduled activity,Lower scheduled activity,True,0
+10322,Middle range,Middle range,True,0
+10323,Middle range,Middle range,True,0
+10324,Middle range,Middle range,True,0
+10325,Middle range,Middle range,True,0
+10326,Middle range,Middle range,True,0
+10327,Lower scheduled activity,Lower scheduled activity,True,0
+10328,Middle range,Middle range,True,0
+10329,Middle range,Lower scheduled activity,False,0
+10330,Middle range,Middle range,True,0
+10331,Middle range,Middle range,True,0
+10332,Middle range,Middle range,True,0
+10333,Higher scheduled activity,Higher scheduled activity,True,1
+10334,Higher scheduled activity,Higher scheduled activity,True,1
+10335,Middle range,Higher scheduled activity,False,0
+10336,Middle range,Middle range,True,0
+10337,Middle range,Middle range,True,0
+10338,Middle range,Middle range,True,0
+10339,Middle range,Middle range,True,0
+10340,Lower scheduled activity,Lower scheduled activity,True,0
+10341,Middle range,Middle range,True,0
+10342,Middle range,Middle range,True,0
+10343,Middle range,Middle range,True,0
+10344,Middle range,Higher scheduled activity,False,0
+10345,Middle range,Higher scheduled activity,False,0
+10346,Middle range,Higher scheduled activity,False,0
+10347,Middle range,Higher scheduled activity,False,0
+10348,Middle range,Middle range,True,0
+10349,Middle range,Middle range,True,0
+10350,Middle range,Middle range,True,0
+10351,Middle range,Middle range,True,0
+10352,Middle range,Middle range,True,0
+10353,Middle range,Middle range,True,0
+10354,Middle range,Middle range,True,0
+10355,Middle range,Middle range,True,0
+10356,Middle range,Lower scheduled activity,False,0
+10357,Middle range,Middle range,True,0
+10358,Middle range,Middle range,True,0
+10359,Middle range,Middle range,True,0
+10360,Middle range,Middle range,True,0
+10361,Middle range,Lower scheduled activity,False,0
+10362,Middle range,Middle range,True,0
+10363,Middle range,Middle range,True,0
+10364,Middle range,Middle range,True,0
+10365,Middle range,Middle range,True,0
+10366,Lower scheduled activity,Lower scheduled activity,True,0
+10367,Middle range,Middle range,True,0
+10368,Middle range,Middle range,True,0
+10369,Middle range,Middle range,True,0
+10370,Middle range,Middle range,True,0
+10371,Middle range,Middle range,True,0
+10372,Middle range,Lower scheduled activity,False,0
+10373,Middle range,Middle range,True,0
+10374,Middle range,Lower scheduled activity,False,0
+10375,Middle range,Middle range,True,0
+10376,Middle range,Middle range,True,0
+10377,Middle range,Middle range,True,0
+10378,Middle range,Middle range,True,0
+10379,Middle range,Lower scheduled activity,False,0
+10380,Middle range,Middle range,True,0
+10381,Middle range,Middle range,True,0
+10382,Middle range,Middle range,True,0
+10383,Lower scheduled activity,Lower scheduled activity,True,0
+10384,Lower scheduled activity,Lower scheduled activity,True,0
+10385,Lower scheduled activity,Lower scheduled activity,True,0
+10386,Middle range,Middle range,True,0
+10387,Middle range,Middle range,True,0
+10388,Middle range,Middle range,True,0
+10389,Middle range,Middle range,True,0
+10390,Middle range,Middle range,True,0
+10391,Middle range,Middle range,True,0
+10392,Middle range,Middle range,True,0
+10393,Middle range,Higher scheduled activity,False,0
+10394,Middle range,Middle range,True,0
+10395,Middle range,Middle range,True,0
+10396,Middle range,Middle range,True,0
+10397,Middle range,Middle range,True,0
+10398,Middle range,Higher scheduled activity,False,0
+10399,Middle range,Higher scheduled activity,False,0
+10400,Middle range,Middle range,True,0
+10401,Middle range,Middle range,True,0
+10402,Middle range,Middle range,True,0
+10403,Middle range,Higher scheduled activity,False,0
+10404,Middle range,Middle range,True,0
+10405,Middle range,Middle range,True,0
+10406,Middle range,Middle range,True,0
+10407,Middle range,Higher scheduled activity,False,0
+10408,Middle range,Middle range,True,0
+10409,Higher scheduled activity,Higher scheduled activity,True,1
+10410,Middle range,Middle range,True,0
+10411,Middle range,Higher scheduled activity,False,0
+10412,Middle range,Middle range,True,0
+10413,Middle range,Middle range,True,0
+10414,Middle range,Middle range,True,0
+10415,Middle range,Middle range,True,0
+10416,Middle range,Higher scheduled activity,False,0
+10417,Middle range,Middle range,True,0
+10418,Middle range,Middle range,True,0
+10419,Middle range,Middle range,True,0
+10420,Middle range,Middle range,True,1
+10421,Middle range,Middle range,True,1
+10422,Middle range,Middle range,True,0
+10423,Middle range,Middle range,True,1
+10424,Middle range,Middle range,True,0
+10425,Higher scheduled activity,Higher scheduled activity,True,0
+10426,Middle range,Middle range,True,0
+10427,Middle range,Middle range,True,0
+10428,Higher scheduled activity,Higher scheduled activity,True,1
+10429,Middle range,Higher scheduled activity,False,0
+10430,Middle range,Middle range,True,0
+10431,Middle range,Middle range,True,0
+10432,Middle range,Middle range,True,0
+10433,Middle range,Middle range,True,1
+10434,Middle range,Middle range,True,0
+10435,Middle range,Middle range,True,0
+10436,Middle range,Middle range,True,0
+10437,Lower scheduled activity,Lower scheduled activity,True,0
+10438,Lower scheduled activity,Lower scheduled activity,True,0
+10439,Middle range,Middle range,True,0
+10440,Lower scheduled activity,Lower scheduled activity,True,0
+10441,Middle range,Middle range,True,0
+10442,Middle range,Middle range,True,0
+10443,Middle range,Middle range,True,0
+10444,Middle range,Middle range,True,0
+10445,Middle range,Middle range,True,0
+10446,Higher scheduled activity,Higher scheduled activity,True,1
+10447,Middle range,Middle range,True,0
+10448,Middle range,Middle range,True,0
+10449,Middle range,Middle range,True,0
+10450,Middle range,Middle range,True,0
+10451,Middle range,Lower scheduled activity,False,0
+10452,Middle range,Middle range,True,0
+10453,Middle range,Lower scheduled activity,False,0
+10454,Middle range,Middle range,True,0
+10455,Middle range,Middle range,True,0
+10456,Middle range,Middle range,True,0
+10457,Middle range,Middle range,True,0
+10458,Middle range,Middle range,True,0
+10459,Middle range,Middle range,True,0
+10460,Middle range,Middle range,True,0
+10461,Middle range,Middle range,True,0
+10462,Middle range,Middle range,True,0
+10463,Middle range,Middle range,True,0
+10464,Middle range,Middle range,True,0
+10465,Middle range,Middle range,True,0
+10466,Middle range,Middle range,True,0
+10467,Lower scheduled activity,Lower scheduled activity,True,0
+10468,Middle range,Middle range,True,0
+10469,Middle range,Middle range,True,0
+10470,Middle range,Middle range,True,0
+10471,Middle range,Higher scheduled activity,False,0
+10472,Middle range,Higher scheduled activity,False,0
+10473,Middle range,Higher scheduled activity,False,0
+10474,Middle range,Middle range,True,0
+10475,Middle range,Middle range,True,0
+10476,Middle range,Middle range,True,0
+10477,Middle range,Middle range,True,0
+10478,Higher scheduled activity,Higher scheduled activity,True,1
+10479,Middle range,Middle range,True,1
+10480,Middle range,Middle range,True,0
+10481,Middle range,Higher scheduled activity,False,0
+10482,Middle range,Middle range,True,0
+10483,Middle range,Middle range,True,0
+10484,Middle range,Middle range,True,0
+10485,Middle range,Middle range,True,0
+10486,Middle range,Middle range,True,0
+10487,Middle range,Middle range,True,0
+10488,Middle range,Middle range,True,0
+10489,Middle range,Middle range,True,0
+10490,Middle range,Middle range,True,0
+10491,Middle range,Middle range,True,0
+10492,Middle range,Middle range,True,0
+10493,Middle range,Middle range,True,0
+10494,Middle range,Middle range,True,0
+10495,Middle range,Middle range,True,0
+10496,Middle range,Middle range,True,1
+10497,Middle range,Middle range,True,0
+10498,Middle range,Middle range,True,0
+10499,Middle range,Middle range,True,0
+10500,Middle range,Middle range,True,1
+10501,Middle range,Middle range,True,1
+10502,Middle range,Middle range,True,0
+10503,Middle range,Middle range,True,0
+10504,Middle range,Middle range,True,0
+10505,Middle range,Middle range,True,0
+10506,Middle range,Middle range,True,0
+10507,Middle range,Middle range,True,0
+10508,Middle range,Middle range,True,0
+10509,Middle range,Middle range,True,0
+10510,Middle range,Middle range,True,0
+10511,Middle range,Middle range,True,0
+10512,Higher scheduled activity,Higher scheduled activity,True,1
+10513,Middle range,Middle range,True,0
+10514,Middle range,Middle range,True,0
+10515,Middle range,Middle range,True,0
+10516,Middle range,Middle range,True,0
+10517,Higher scheduled activity,Higher scheduled activity,True,1
+10518,Higher scheduled activity,Higher scheduled activity,True,1
+10519,Middle range,Middle range,True,0
+10520,Lower scheduled activity,Lower scheduled activity,True,0
+10521,Middle range,Middle range,True,0
+10522,Middle range,Middle range,True,0
+10523,Middle range,Middle range,True,0
+10524,Middle range,Middle range,True,0
+10525,Middle range,Middle range,True,0
+10526,Middle range,Middle range,True,0
+10527,Middle range,Middle range,True,0
+10528,Middle range,Middle range,True,0
+10529,Higher scheduled activity,Higher scheduled activity,True,1
+10530,Middle range,Middle range,True,0
+10531,Middle range,Middle range,True,0
+10532,Middle range,Middle range,True,0
+10533,Higher scheduled activity,Higher scheduled activity,True,1
+10534,Middle range,Middle range,True,0
+10535,Middle range,Middle range,True,0
+10536,Middle range,Middle range,True,0
+10537,Middle range,Middle range,True,1
+10538,Middle range,Middle range,True,0
+10539,Higher scheduled activity,Higher scheduled activity,True,1
+10540,Middle range,Middle range,True,0
+10541,Middle range,Middle range,True,0
+10542,Middle range,Middle range,True,0
+10543,Middle range,Middle range,True,0
+10544,Middle range,Higher scheduled activity,False,0
+10545,Middle range,Middle range,True,0
+10546,Middle range,Higher scheduled activity,False,0
+10547,Middle range,Middle range,True,0
+10548,Middle range,Middle range,True,0
+10549,Middle range,Middle range,True,0
+10550,Middle range,Middle range,True,0
+10551,Middle range,Middle range,True,0
+10552,Middle range,Middle range,True,0
+10553,Middle range,Middle range,True,1
+10554,Middle range,Middle range,True,0
+10555,Middle range,Middle range,True,0
+10556,Middle range,Middle range,True,0
+10557,Middle range,Middle range,True,0
+10558,Middle range,Middle range,True,0
+10559,Middle range,Middle range,True,0
+10560,Middle range,Middle range,True,1
+10561,Higher scheduled activity,Higher scheduled activity,True,1
+10562,Middle range,Middle range,True,0
+10563,Middle range,Middle range,True,0
+10564,Middle range,Middle range,True,0
+10565,Middle range,Middle range,True,0
+10566,Middle range,Higher scheduled activity,False,0
+10567,Middle range,Middle range,True,0
+10568,Middle range,Middle range,True,0
+10569,Middle range,Middle range,True,0
+10570,Middle range,Middle range,True,0
+10571,Middle range,Middle range,True,0
+10572,Middle range,Middle range,True,0
+10573,Middle range,Higher scheduled activity,False,0
+10574,Middle range,Middle range,True,0
+10575,Lower scheduled activity,Lower scheduled activity,True,0
+10576,Lower scheduled activity,Lower scheduled activity,True,0
+10577,Lower scheduled activity,Lower scheduled activity,True,0
+10578,Middle range,Middle range,True,0
+10579,Middle range,Middle range,True,0
+10580,Middle range,Middle range,True,0
+10581,Middle range,Middle range,True,0
+10582,Lower scheduled activity,Lower scheduled activity,True,0
+10583,Lower scheduled activity,Lower scheduled activity,True,0
+10584,Middle range,Middle range,True,0
+10585,Middle range,Higher scheduled activity,False,0
+10586,Middle range,Middle range,True,0
+10587,Middle range,Middle range,True,0
+10588,Middle range,Middle range,True,0
+10589,Middle range,Middle range,True,0
+10590,Middle range,Middle range,True,0
+10591,Middle range,Middle range,True,0
+10592,Higher scheduled activity,Higher scheduled activity,True,1
+10593,Higher scheduled activity,Higher scheduled activity,True,1
+10594,Middle range,Middle range,True,0
+10595,Middle range,Middle range,True,0
+10596,Middle range,Lower scheduled activity,False,0
+10597,Middle range,Lower scheduled activity,False,0
+10598,Middle range,Middle range,True,0
+10599,Middle range,Middle range,True,0
+10600,Middle range,Middle range,True,0
+10601,Middle range,Middle range,True,0
+10602,Middle range,Higher scheduled activity,False,0
+10603,Middle range,Middle range,True,0
+10604,Middle range,Middle range,True,0
+10605,Middle range,Middle range,True,0
+10606,Middle range,Middle range,True,0
+10607,Middle range,Higher scheduled activity,False,0
+10608,Middle range,Lower scheduled activity,False,0
+10609,Middle range,Middle range,True,0
+10610,Middle range,Middle range,True,0
+10611,Middle range,Middle range,True,0
+10612,Lower scheduled activity,Lower scheduled activity,True,0
+10613,Middle range,Middle range,True,0
+10614,Middle range,Middle range,True,0
+10615,Middle range,Middle range,True,0
+10616,Middle range,Middle range,True,0
+10617,Middle range,Middle range,True,0
+10618,Middle range,Middle range,True,0
+10619,Middle range,Middle range,True,0
+10620,Middle range,Middle range,True,0
+10621,Middle range,Middle range,True,0
+10622,Middle range,Middle range,True,0
+10623,Middle range,Middle range,True,0
+10624,Middle range,Middle range,True,0
+10625,Middle range,Middle range,True,0
+10626,Middle range,Middle range,True,0
+10627,Higher scheduled activity,Higher scheduled activity,True,1
+10628,Middle range,Middle range,True,0
+10629,Middle range,Middle range,True,0
+10630,Middle range,Middle range,True,0
+10631,Middle range,Middle range,True,0
+10632,Middle range,Middle range,True,0
+10633,Middle range,Middle range,True,0
+10634,Higher scheduled activity,Higher scheduled activity,True,1
+10635,Middle range,Middle range,True,0
+10636,Middle range,Middle range,True,0
+10637,Middle range,Middle range,True,0
+10638,Middle range,Middle range,True,0
+10639,Middle range,Middle range,True,0
+10640,Middle range,Middle range,True,0
+10641,Middle range,Middle range,True,0
+10642,Middle range,Middle range,True,0
+10643,Middle range,Higher scheduled activity,False,1
+10644,Middle range,Middle range,True,0
+10645,Middle range,Middle range,True,0
+10646,Middle range,Lower scheduled activity,False,0
+10647,Middle range,Middle range,True,0
+10648,Middle range,Middle range,True,0
+10649,Middle range,Middle range,True,0
+10650,Middle range,Middle range,True,0
+10651,Middle range,Middle range,True,0
+10652,Middle range,Middle range,True,0
+10653,Middle range,Middle range,True,0
+10654,Middle range,Middle range,True,1
+10655,Middle range,Middle range,True,1
+10656,Middle range,Middle range,True,0
+10657,Middle range,Higher scheduled activity,False,0
+10658,Middle range,Middle range,True,0
+10659,Middle range,Middle range,True,0
+10660,Middle range,Middle range,True,0
+10661,Middle range,Middle range,True,0
+10662,Middle range,Middle range,True,0
+10663,Middle range,Middle range,True,0
+10664,Middle range,Middle range,True,0
+10665,Middle range,Lower scheduled activity,False,0
+10666,Middle range,Lower scheduled activity,False,0
+10667,Middle range,Middle range,True,0
+10668,Middle range,Middle range,True,0
+10669,Middle range,Middle range,True,1
+10670,Middle range,Middle range,True,1

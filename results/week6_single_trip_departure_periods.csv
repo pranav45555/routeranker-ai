@@ -1,0 +1,6 @@
+time_period,number_of_routes,percentage
+Evening peak (16:00-20:00),33,38.37
+Morning peak (05:00-09:00),23,26.74
+Late morning (09:00-12:00),11,12.79
+Night / other hours,10,11.63
+Afternoon (12:00-16:00),9,10.47

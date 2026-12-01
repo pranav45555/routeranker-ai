@@ -1,0 +1,3 @@
+agency_id,route_count,average_distinct_trips,median_distinct_trips,average_peak_hour_trips,average_active_hours
+DIMTS,1178,36.4,24.0,9.3,13.4
+DTC,1225,37.97,20.0,9.37,14.7

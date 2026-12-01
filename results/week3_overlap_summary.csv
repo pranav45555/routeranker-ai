@@ -1,0 +1,6 @@
+metric,value
+Candidate pairs inspected,20
+Pairs with identical ordered stop sequences,20
+Pairs with different ordered stop sequences,0
+Pairs with identical stop-set similarity of 1.0,20
+Agencies represented in these pairs,1

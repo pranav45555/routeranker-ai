@@ -1,0 +1,3 @@
+cluster,active_route_hours,total_route_hour_trips,max_trips_in_one_hour,average_trips_per_active_hour,distinct_trips,average_stops_per_trip,average_trip_distance_km
+0,13.25,55.56,6.11,3.77,23.48,40.17,22.94
+1,18.79,307.86,27.97,16.28,116.64,46.2,27.52

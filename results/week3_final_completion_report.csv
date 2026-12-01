@@ -1,0 +1,13 @@
+task,status
+Route activity analysis,Completed
+Hourly scheduled-service analysis,Completed
+Agency-wise comparison,Completed
+Low-frequency route investigation,Completed
+Estimated route-distance analysis,Completed
+Distance-trip correlation analysis,Completed
+Route stop-coverage analysis,Completed
+Potential route-overlap analysis,Completed
+Final EDA summary,Completed
+Hourly scheduled-service visualization,Completed
+Geographic route-density heatmap,Completed
+Top 20 route-density stops identification,Completed

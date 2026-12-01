@@ -1,0 +1,7 @@
+Metric,Before simulation,After simulation
+Routes evaluated,123.0,123.0
+Average largest gap (hours),7.69,4.31
+Median largest gap (hours),7.5,3.88
+Routes with gap above 4 hours,123.0,55.0
+Routes with gap above 6 hours,81.0,7.0
+Routes with gap above 8 hours,47.0,5.0
